@@ -1,0 +1,892 @@
+2025-09-21 10:46:37 INFO main - Try to start service thread:NettyEventExecutor started:false lastThread:null
+2025-09-21 10:46:37 INFO main - Try to start service thread:FileWatchService started:false lastThread:null
+2025-09-21 10:46:37 INFO main - Try to start service thread:org.apache.rocketmq.namesrv.routeinfo.BatchUnregistrationService started:false lastThread:null
+2025-09-21 10:46:37 INFO FileWatchService - FileWatchService service started
+2025-09-21 10:46:40 INFO main - brokerConfigPath=
+2025-09-21 10:46:40 INFO main - rocketmqHome=/home/app/rocketmq
+2025-09-21 10:46:40 INFO main - namesrvAddr=localhost:9876
+2025-09-21 10:46:40 INFO main - listenPort=6888
+2025-09-21 10:46:40 INFO main - brokerIP1=127.0.0.1
+2025-09-21 10:46:40 INFO main - brokerIP2=172.19.0.3
+2025-09-21 10:46:40 INFO main - recoverConcurrently=false
+2025-09-21 10:46:40 INFO main - brokerPermission=6
+2025-09-21 10:46:40 INFO main - defaultTopicQueueNums=8
+2025-09-21 10:46:40 INFO main - autoCreateTopicEnable=true
+2025-09-21 10:46:40 INFO main - clusterTopicEnable=true
+2025-09-21 10:46:40 INFO main - brokerTopicEnable=true
+2025-09-21 10:46:40 INFO main - autoCreateSubscriptionGroup=true
+2025-09-21 10:46:40 INFO main - messageStorePlugIn=
+2025-09-21 10:46:40 INFO main - msgTraceTopicName=RMQ_SYS_TRACE_TOPIC
+2025-09-21 10:46:40 INFO main - traceTopicEnable=false
+2025-09-21 10:46:40 INFO main - sendMessageThreadPoolNums=4
+2025-09-21 10:46:40 INFO main - putMessageFutureThreadPoolNums=4
+2025-09-21 10:46:40 INFO main - pullMessageThreadPoolNums=48
+2025-09-21 10:46:40 INFO main - litePullMessageThreadPoolNums=48
+2025-09-21 10:46:40 INFO main - ackMessageThreadPoolNums=3
+2025-09-21 10:46:40 INFO main - processReplyMessageThreadPoolNums=48
+2025-09-21 10:46:40 INFO main - queryMessageThreadPoolNums=24
+2025-09-21 10:46:40 INFO main - adminBrokerThreadPoolNums=16
+2025-09-21 10:46:40 INFO main - clientManageThreadPoolNums=32
+2025-09-21 10:46:40 INFO main - consumerManageThreadPoolNums=32
+2025-09-21 10:46:40 INFO main - loadBalanceProcessorThreadPoolNums=32
+2025-09-21 10:46:40 INFO main - heartbeatThreadPoolNums=16
+2025-09-21 10:46:40 INFO main - recoverThreadPoolNums=32
+2025-09-21 10:46:40 INFO main - endTransactionThreadPoolNums=40
+2025-09-21 10:46:40 INFO main - flushConsumerOffsetInterval=5000
+2025-09-21 10:46:40 INFO main - flushConsumerOffsetHistoryInterval=60000
+2025-09-21 10:46:40 INFO main - rejectTransactionMessage=false
+2025-09-21 10:46:40 INFO main - fetchNameSrvAddrByDnsLookup=false
+2025-09-21 10:46:40 INFO main - fetchNamesrvAddrByAddressServer=false
+2025-09-21 10:46:40 INFO main - sendThreadPoolQueueCapacity=10000
+2025-09-21 10:46:40 INFO main - putThreadPoolQueueCapacity=10000
+2025-09-21 10:46:40 INFO main - pullThreadPoolQueueCapacity=100000
+2025-09-21 10:46:40 INFO main - litePullThreadPoolQueueCapacity=100000
+2025-09-21 10:46:40 INFO main - ackThreadPoolQueueCapacity=100000
+2025-09-21 10:46:40 INFO main - replyThreadPoolQueueCapacity=10000
+2025-09-21 10:46:40 INFO main - queryThreadPoolQueueCapacity=20000
+2025-09-21 10:46:40 INFO main - clientManagerThreadPoolQueueCapacity=1000000
+2025-09-21 10:46:40 INFO main - consumerManagerThreadPoolQueueCapacity=1000000
+2025-09-21 10:46:40 INFO main - heartbeatThreadPoolQueueCapacity=50000
+2025-09-21 10:46:40 INFO main - endTransactionPoolQueueCapacity=100000
+2025-09-21 10:46:40 INFO main - adminBrokerThreadPoolQueueCapacity=10000
+2025-09-21 10:46:40 INFO main - loadBalanceThreadPoolQueueCapacity=100000
+2025-09-21 10:46:40 INFO main - filterServerNums=0
+2025-09-21 10:46:40 INFO main - longPollingEnable=true
+2025-09-21 10:46:40 INFO main - shortPollingTimeMills=1000
+2025-09-21 10:46:40 INFO main - notifyConsumerIdsChangedEnable=true
+2025-09-21 10:46:40 INFO main - highSpeedMode=false
+2025-09-21 10:46:40 INFO main - commercialBaseCount=1
+2025-09-21 10:46:40 INFO main - commercialSizePerMsg=4096
+2025-09-21 10:46:40 INFO main - accountStatsEnable=true
+2025-09-21 10:46:40 INFO main - accountStatsPrintZeroValues=true
+2025-09-21 10:46:40 INFO main - transferMsgByHeap=true
+2025-09-21 10:46:40 INFO main - maxDelayTime=40
+2025-09-21 10:46:40 INFO main - regionId=DefaultRegion
+2025-09-21 10:46:40 INFO main - registerBrokerTimeoutMills=24000
+2025-09-21 10:46:40 INFO main - sendHeartbeatTimeoutMillis=1000
+2025-09-21 10:46:40 INFO main - slaveReadEnable=false
+2025-09-21 10:46:40 INFO main - disableConsumeIfConsumerReadSlowly=false
+2025-09-21 10:46:40 INFO main - consumerFallbehindThreshold=17179869184
+2025-09-21 10:46:40 INFO main - brokerFastFailureEnable=true
+2025-09-21 10:46:40 INFO main - waitTimeMillsInSendQueue=200
+2025-09-21 10:46:40 INFO main - waitTimeMillsInPullQueue=5000
+2025-09-21 10:46:40 INFO main - waitTimeMillsInLitePullQueue=5000
+2025-09-21 10:46:40 INFO main - waitTimeMillsInHeartbeatQueue=31000
+2025-09-21 10:46:40 INFO main - waitTimeMillsInTransactionQueue=3000
+2025-09-21 10:46:40 INFO main - waitTimeMillsInAckQueue=3000
+2025-09-21 10:46:40 INFO main - startAcceptSendRequestTimeStamp=0
+2025-09-21 10:46:40 INFO main - traceOn=true
+2025-09-21 10:46:40 INFO main - enableCalcFilterBitMap=false
+2025-09-21 10:46:40 INFO main - rejectPullConsumerEnable=false
+2025-09-21 10:46:40 INFO main - expectConsumerNumUseFilter=32
+2025-09-21 10:46:40 INFO main - maxErrorRateOfBloomFilter=20
+2025-09-21 10:46:40 INFO main - filterDataCleanTimeSpan=86400000
+2025-09-21 10:46:40 INFO main - filterSupportRetry=false
+2025-09-21 10:46:40 INFO main - enablePropertyFilter=false
+2025-09-21 10:46:40 INFO main - compressedRegister=false
+2025-09-21 10:46:40 INFO main - forceRegister=true
+2025-09-21 10:46:40 INFO main - registerNameServerPeriod=30000
+2025-09-21 10:46:40 INFO main - brokerHeartbeatInterval=1000
+2025-09-21 10:46:40 INFO main - brokerNotActiveTimeoutMillis=10000
+2025-09-21 10:46:40 INFO main - enableNetWorkFlowControl=false
+2025-09-21 10:46:40 INFO main - enableBroadcastOffsetStore=true
+2025-09-21 10:46:40 INFO main - broadcastOffsetExpireSecond=120
+2025-09-21 10:46:40 INFO main - broadcastOffsetExpireMaxSecond=300
+2025-09-21 10:46:40 INFO main - popPollingSize=1024
+2025-09-21 10:46:40 INFO main - popPollingMapSize=100000
+2025-09-21 10:46:40 INFO main - maxPopPollingSize=100000
+2025-09-21 10:46:40 INFO main - reviveQueueNum=8
+2025-09-21 10:46:40 INFO main - reviveInterval=1000
+2025-09-21 10:46:40 INFO main - reviveMaxSlow=3
+2025-09-21 10:46:40 INFO main - reviveScanTime=10000
+2025-09-21 10:46:40 INFO main - enableSkipLongAwaitingAck=false
+2025-09-21 10:46:40 INFO main - reviveAckWaitMs=180000
+2025-09-21 10:46:40 INFO main - enablePopLog=false
+2025-09-21 10:46:40 INFO main - enablePopBufferMerge=false
+2025-09-21 10:46:40 INFO main - popCkStayBufferTime=10000
+2025-09-21 10:46:40 INFO main - popCkStayBufferTimeOut=3000
+2025-09-21 10:46:40 INFO main - popCkMaxBufferSize=200000
+2025-09-21 10:46:40 INFO main - popCkOffsetMaxQueueSize=20000
+2025-09-21 10:46:40 INFO main - enableNotifyAfterPopOrderLockRelease=true
+2025-09-21 10:46:40 INFO main - realTimeNotifyConsumerChange=true
+2025-09-21 10:46:40 INFO main - litePullMessageEnable=true
+2025-09-21 10:46:40 INFO main - syncBrokerMemberGroupPeriod=1000
+2025-09-21 10:46:40 INFO main - loadBalancePollNameServerInterval=30000
+2025-09-21 10:46:40 INFO main - cleanOfflineBrokerInterval=30000
+2025-09-21 10:46:40 INFO main - serverLoadBalancerEnable=true
+2025-09-21 10:46:40 INFO main - defaultMessageRequestMode=PULL
+2025-09-21 10:46:40 INFO main - defaultPopShareQueueNum=-1
+2025-09-21 10:46:40 INFO main - transactionTimeOut=6000
+2025-09-21 10:46:40 INFO main - transactionCheckMax=15
+2025-09-21 10:46:40 INFO main - transactionCheckInterval=60000
+2025-09-21 10:46:40 INFO main - transactionOpMsgMaxSize=4096
+2025-09-21 10:46:40 INFO main - transactionOpBatchInterval=3000
+2025-09-21 10:46:40 INFO main - aclEnable=false
+2025-09-21 10:46:40 INFO main - storeReplyMessageEnable=true
+2025-09-21 10:46:40 INFO main - enableDetailStat=true
+2025-09-21 10:46:40 INFO main - autoDeleteUnusedStats=false
+2025-09-21 10:46:40 INFO main - isolateLogEnable=false
+2025-09-21 10:46:40 INFO main - forwardTimeout=3000
+2025-09-21 10:46:40 INFO main - enableSlaveActingMaster=false
+2025-09-21 10:46:40 INFO main - enableRemoteEscape=false
+2025-09-21 10:46:40 INFO main - skipPreOnline=false
+2025-09-21 10:46:40 INFO main - asyncSendEnable=true
+2025-09-21 10:46:40 INFO main - useServerSideResetOffset=false
+2025-09-21 10:46:40 INFO main - consumerOffsetUpdateVersionStep=500
+2025-09-21 10:46:40 INFO main - delayOffsetUpdateVersionStep=200
+2025-09-21 10:46:40 INFO main - lockInStrictMode=false
+2025-09-21 10:46:40 INFO main - compatibleWithOldNameSrv=true
+2025-09-21 10:46:40 INFO main - enableControllerMode=false
+2025-09-21 10:46:40 INFO main - controllerAddr=
+2025-09-21 10:46:40 INFO main - fetchControllerAddrByDnsLookup=false
+2025-09-21 10:46:40 INFO main - syncBrokerMetadataPeriod=5000
+2025-09-21 10:46:40 INFO main - checkSyncStateSetPeriod=5000
+2025-09-21 10:46:40 INFO main - syncControllerMetadataPeriod=10000
+2025-09-21 10:46:40 INFO main - controllerHeartBeatTimeoutMills=10000
+2025-09-21 10:46:40 INFO main - validateSystemTopicWhenUpdateTopic=true
+2025-09-21 10:46:40 INFO main - brokerElectionPriority=2147483647
+2025-09-21 10:46:40 INFO main - metricsExporterType=DISABLE
+2025-09-21 10:46:40 INFO main - metricsGrpcExporterTarget=
+2025-09-21 10:46:40 INFO main - metricsGrpcExporterHeader=
+2025-09-21 10:46:40 INFO main - metricGrpcExporterTimeOutInMills=3000
+2025-09-21 10:46:40 INFO main - metricGrpcExporterIntervalInMills=60000
+2025-09-21 10:46:40 INFO main - metricsPromExporterPort=5557
+2025-09-21 10:46:40 INFO main - metricsPromExporterHost=
+2025-09-21 10:46:40 INFO main - metricsLabel=
+2025-09-21 10:46:40 INFO main - metricsInDelta=false
+2025-09-21 10:46:40 INFO main - channelExpiredTimeout=120000
+2025-09-21 10:46:40 INFO main - subscriptionExpiredTimeout=600000
+2025-09-21 10:46:40 INFO main - estimateAccumulation=true
+2025-09-21 10:46:40 INFO main - bindAddress=0.0.0.0
+2025-09-21 10:46:40 INFO main - listenPort=10911
+2025-09-21 10:46:40 INFO main - serverWorkerThreads=8
+2025-09-21 10:46:40 INFO main - serverCallbackExecutorThreads=0
+2025-09-21 10:46:40 INFO main - serverSelectorThreads=3
+2025-09-21 10:46:40 INFO main - serverOnewaySemaphoreValue=256
+2025-09-21 10:46:40 INFO main - serverAsyncSemaphoreValue=64
+2025-09-21 10:46:40 INFO main - serverChannelMaxIdleTimeSeconds=120
+2025-09-21 10:46:40 INFO main - serverSocketSndBufSize=0
+2025-09-21 10:46:40 INFO main - serverSocketRcvBufSize=0
+2025-09-21 10:46:40 INFO main - writeBufferHighWaterMark=0
+2025-09-21 10:46:40 INFO main - writeBufferLowWaterMark=0
+2025-09-21 10:46:40 INFO main - serverSocketBacklog=1024
+2025-09-21 10:46:40 INFO main - serverPooledByteBufAllocatorEnable=true
+2025-09-21 10:46:40 INFO main - useEpollNativeSelector=false
+2025-09-21 10:46:40 INFO main - clientWorkerThreads=4
+2025-09-21 10:46:40 INFO main - clientCallbackExecutorThreads=16
+2025-09-21 10:46:40 INFO main - clientOnewaySemaphoreValue=65535
+2025-09-21 10:46:40 INFO main - clientAsyncSemaphoreValue=65535
+2025-09-21 10:46:40 INFO main - connectTimeoutMillis=3000
+2025-09-21 10:46:40 INFO main - channelNotActiveInterval=60000
+2025-09-21 10:46:40 INFO main - clientChannelMaxIdleTimeSeconds=120
+2025-09-21 10:46:40 INFO main - clientSocketSndBufSize=0
+2025-09-21 10:46:40 INFO main - clientSocketRcvBufSize=0
+2025-09-21 10:46:40 INFO main - clientPooledByteBufAllocatorEnable=false
+2025-09-21 10:46:40 INFO main - clientCloseSocketIfTimeout=true
+2025-09-21 10:46:40 INFO main - useTLS=false
+2025-09-21 10:46:40 INFO main - socksProxyConfig={}
+2025-09-21 10:46:40 INFO main - writeBufferHighWaterMark=0
+2025-09-21 10:46:40 INFO main - writeBufferLowWaterMark=0
+2025-09-21 10:46:40 INFO main - disableCallbackExecutor=false
+2025-09-21 10:46:40 INFO main - disableNettyWorkerGroup=false
+2025-09-21 10:46:40 INFO main - storePathRootDir=/home/app/data/rocketmq/store
+2025-09-21 10:46:40 INFO main - storePathCommitLog=
+2025-09-21 10:46:40 INFO main - storePathDLedgerCommitLog=
+2025-09-21 10:46:40 INFO main - storePathEpochFile=/home/app/store/epochFileCheckpoint
+2025-09-21 10:46:40 INFO main - readOnlyCommitLogStorePaths=
+2025-09-21 10:46:40 INFO main - mappedFileSizeCommitLog=1073741824
+2025-09-21 10:46:40 INFO main - compactionMappedFileSize=104857600
+2025-09-21 10:46:40 INFO main - compactionCqMappedFileSize=10485760
+2025-09-21 10:46:40 INFO main - compactionScheduleInternal=900000
+2025-09-21 10:46:40 INFO main - maxOffsetMapSize=104857600
+2025-09-21 10:46:40 INFO main - compactionThreadNum=0
+2025-09-21 10:46:40 INFO main - enableCompaction=true
+2025-09-21 10:46:40 INFO main - mappedFileSizeTimerLog=104857600
+2025-09-21 10:46:40 INFO main - timerPrecisionMs=1000
+2025-09-21 10:46:40 INFO main - timerRollWindowSlot=172800
+2025-09-21 10:46:40 INFO main - timerFlushIntervalMs=1000
+2025-09-21 10:46:40 INFO main - timerGetMessageThreadNum=3
+2025-09-21 10:46:40 INFO main - timerPutMessageThreadNum=3
+2025-09-21 10:46:40 INFO main - timerEnableDisruptor=false
+2025-09-21 10:46:40 INFO main - timerEnableCheckMetrics=true
+2025-09-21 10:46:40 INFO main - timerInterceptDelayLevel=false
+2025-09-21 10:46:40 INFO main - timerMaxDelaySec=259200
+2025-09-21 10:46:40 INFO main - timerWheelEnable=true
+2025-09-21 10:46:40 INFO main - disappearTimeAfterStart=-1
+2025-09-21 10:46:40 INFO main - timerStopEnqueue=false
+2025-09-21 10:46:40 INFO main - timerCheckMetricsWhen=05
+2025-09-21 10:46:40 INFO main - timerSkipUnknownError=false
+2025-09-21 10:46:40 INFO main - timerWarmEnable=false
+2025-09-21 10:46:40 INFO main - timerStopDequeue=false
+2025-09-21 10:46:40 INFO main - timerCongestNumEachSlot=2147483647
+2025-09-21 10:46:40 INFO main - timerMetricSmallThreshold=1000000
+2025-09-21 10:46:40 INFO main - timerProgressLogIntervalMs=10000
+2025-09-21 10:46:40 INFO main - mappedFileSizeConsumeQueue=6000000
+2025-09-21 10:46:40 INFO main - enableConsumeQueueExt=false
+2025-09-21 10:46:40 INFO main - mappedFileSizeConsumeQueueExt=50331648
+2025-09-21 10:46:40 INFO main - mapperFileSizeBatchConsumeQueue=13800000
+2025-09-21 10:46:40 INFO main - bitMapLengthConsumeQueueExt=64
+2025-09-21 10:46:40 INFO main - flushIntervalCommitLog=500
+2025-09-21 10:46:40 INFO main - commitIntervalCommitLog=200
+2025-09-21 10:46:40 INFO main - maxRecoveryCommitlogFiles=30
+2025-09-21 10:46:40 INFO main - diskSpaceWarningLevelRatio=90
+2025-09-21 10:46:40 INFO main - diskSpaceCleanForciblyRatio=85
+2025-09-21 10:46:40 INFO main - useReentrantLockWhenPutMessage=true
+2025-09-21 10:46:40 INFO main - flushCommitLogTimed=true
+2025-09-21 10:46:40 INFO main - flushIntervalConsumeQueue=1000
+2025-09-21 10:46:40 INFO main - cleanResourceInterval=10000
+2025-09-21 10:46:40 INFO main - deleteCommitLogFilesInterval=100
+2025-09-21 10:46:40 INFO main - deleteConsumeQueueFilesInterval=100
+2025-09-21 10:46:40 INFO main - destroyMapedFileIntervalForcibly=120000
+2025-09-21 10:46:40 INFO main - redeleteHangedFileInterval=120000
+2025-09-21 10:46:40 INFO main - deleteWhen=04
+2025-09-21 10:46:40 INFO main - diskMaxUsedSpaceRatio=75
+2025-09-21 10:46:40 INFO main - fileReservedTime=48
+2025-09-21 10:46:40 INFO main - deleteFileBatchMax=10
+2025-09-21 10:46:40 INFO main - putMsgIndexHightWater=600000
+2025-09-21 10:46:40 INFO main - maxMessageSize=4194304
+2025-09-21 10:46:40 INFO main - checkCRCOnRecover=true
+2025-09-21 10:46:40 INFO main - flushCommitLogLeastPages=4
+2025-09-21 10:46:40 INFO main - commitCommitLogLeastPages=4
+2025-09-21 10:46:40 INFO main - flushLeastPagesWhenWarmMapedFile=4096
+2025-09-21 10:46:40 INFO main - flushConsumeQueueLeastPages=2
+2025-09-21 10:46:40 INFO main - flushCommitLogThoroughInterval=10000
+2025-09-21 10:46:40 INFO main - commitCommitLogThoroughInterval=200
+2025-09-21 10:46:40 INFO main - flushConsumeQueueThoroughInterval=60000
+2025-09-21 10:46:40 INFO main - maxTransferBytesOnMessageInMemory=262144
+2025-09-21 10:46:40 INFO main - maxTransferCountOnMessageInMemory=32
+2025-09-21 10:46:40 INFO main - maxTransferBytesOnMessageInDisk=65536
+2025-09-21 10:46:40 INFO main - maxTransferCountOnMessageInDisk=8
+2025-09-21 10:46:40 INFO main - accessMessageInMemoryMaxRatio=40
+2025-09-21 10:46:40 INFO main - messageIndexEnable=true
+2025-09-21 10:46:40 INFO main - maxHashSlotNum=5000000
+2025-09-21 10:46:40 INFO main - maxIndexNum=20000000
+2025-09-21 10:46:40 INFO main - maxMsgsNumBatch=64
+2025-09-21 10:46:40 INFO main - messageIndexSafe=false
+2025-09-21 10:46:40 INFO main - haListenPort=10912
+2025-09-21 10:46:40 INFO main - haSendHeartbeatInterval=5000
+2025-09-21 10:46:40 INFO main - haHousekeepingInterval=20000
+2025-09-21 10:46:40 INFO main - haTransferBatchSize=32768
+2025-09-21 10:46:40 INFO main - haMasterAddress=
+2025-09-21 10:46:40 INFO main - haMaxGapNotInSync=268435456
+2025-09-21 10:46:40 INFO main - brokerRole=ASYNC_MASTER
+2025-09-21 10:46:40 INFO main - flushDiskType=ASYNC_FLUSH
+2025-09-21 10:46:40 INFO main - syncFlushTimeout=5000
+2025-09-21 10:46:40 INFO main - putMessageTimeout=8000
+2025-09-21 10:46:40 INFO main - slaveTimeout=3000
+2025-09-21 10:46:40 INFO main - messageDelayLevel=1s 5s 10s 30s 1m 2m 3m 4m 5m 6m 7m 8m 9m 10m 20m 30m 1h 2h
+2025-09-21 10:46:40 INFO main - flushDelayOffsetInterval=10000
+2025-09-21 10:46:40 INFO main - cleanFileForciblyEnable=true
+2025-09-21 10:46:40 INFO main - warmMapedFileEnable=false
+2025-09-21 10:46:40 INFO main - offsetCheckInSlave=false
+2025-09-21 10:46:40 INFO main - debugLockEnable=false
+2025-09-21 10:46:40 INFO main - duplicationEnable=false
+2025-09-21 10:46:40 INFO main - diskFallRecorded=true
+2025-09-21 10:46:40 INFO main - osPageCacheBusyTimeOutMills=1000
+2025-09-21 10:46:40 INFO main - defaultQueryMaxNum=32
+2025-09-21 10:46:40 INFO main - transientStorePoolEnable=false
+2025-09-21 10:46:40 INFO main - transientStorePoolSize=5
+2025-09-21 10:46:40 INFO main - fastFailIfNoBufferInStorePool=false
+2025-09-21 10:46:40 INFO main - enableDLegerCommitLog=false
+2025-09-21 10:46:40 INFO main - dLegerGroup=
+2025-09-21 10:46:40 INFO main - dLegerPeers=
+2025-09-21 10:46:40 INFO main - dLegerSelfId=
+2025-09-21 10:46:40 INFO main - preferredLeaderId=
+2025-09-21 10:46:40 INFO main - isEnableBatchPush=false
+2025-09-21 10:46:40 INFO main - enableScheduleMessageStats=true
+2025-09-21 10:46:40 INFO main - enableLmq=false
+2025-09-21 10:46:40 INFO main - enableMultiDispatch=false
+2025-09-21 10:46:40 INFO main - maxLmqConsumeQueueNum=20000
+2025-09-21 10:46:40 INFO main - enableScheduleAsyncDeliver=false
+2025-09-21 10:46:40 INFO main - scheduleAsyncDeliverMaxPendingLimit=2000
+2025-09-21 10:46:40 INFO main - scheduleAsyncDeliverMaxResendNum2Blocked=3
+2025-09-21 10:46:40 INFO main - maxBatchDeleteFilesNum=50
+2025-09-21 10:46:40 INFO main - dispatchCqThreads=10
+2025-09-21 10:46:40 INFO main - dispatchCqCacheNum=4096
+2025-09-21 10:46:40 INFO main - enableAsyncReput=true
+2025-09-21 10:46:40 INFO main - recheckReputOffsetFromCq=false
+2025-09-21 10:46:40 INFO main - maxTopicLength=127
+2025-09-21 10:46:40 INFO main - autoMessageVersionOnTopicLen=true
+2025-09-21 10:46:40 INFO main - travelCqFileNumWhenGetMessage=1
+2025-09-21 10:46:40 INFO main - correctLogicMinOffsetSleepInterval=1
+2025-09-21 10:46:40 INFO main - correctLogicMinOffsetForceInterval=300000
+2025-09-21 10:46:40 INFO main - mappedFileSwapEnable=true
+2025-09-21 10:46:40 INFO main - commitLogForceSwapMapInterval=43200000
+2025-09-21 10:46:40 INFO main - commitLogSwapMapInterval=3600000
+2025-09-21 10:46:40 INFO main - commitLogSwapMapReserveFileNum=100
+2025-09-21 10:46:40 INFO main - logicQueueForceSwapMapInterval=43200000
+2025-09-21 10:46:40 INFO main - logicQueueSwapMapInterval=3600000
+2025-09-21 10:46:40 INFO main - cleanSwapedMapInterval=300000
+2025-09-21 10:46:40 INFO main - logicQueueSwapMapReserveFileNum=20
+2025-09-21 10:46:40 INFO main - searchBcqByCacheEnable=true
+2025-09-21 10:46:40 INFO main - dispatchFromSenderThread=false
+2025-09-21 10:46:40 INFO main - wakeCommitWhenPutMessage=true
+2025-09-21 10:46:40 INFO main - wakeFlushWhenPutMessage=false
+2025-09-21 10:46:40 INFO main - enableCleanExpiredOffset=false
+2025-09-21 10:46:40 INFO main - maxAsyncPutMessageRequests=5000
+2025-09-21 10:46:40 INFO main - pullBatchMaxMessageCount=160
+2025-09-21 10:46:40 INFO main - totalReplicas=1
+2025-09-21 10:46:40 INFO main - inSyncReplicas=1
+2025-09-21 10:46:40 INFO main - minInSyncReplicas=1
+2025-09-21 10:46:40 INFO main - allAckInSyncStateSet=false
+2025-09-21 10:46:40 INFO main - enableAutoInSyncReplicas=false
+2025-09-21 10:46:40 INFO main - haFlowControlEnable=false
+2025-09-21 10:46:40 INFO main - maxHaTransferByteInSecond=104857600
+2025-09-21 10:46:40 INFO main - haMaxTimeSlaveNotCatchup=15000
+2025-09-21 10:46:40 INFO main - syncMasterFlushOffsetWhenStartup=false
+2025-09-21 10:46:40 INFO main - maxChecksumRange=1073741824
+2025-09-21 10:46:40 INFO main - replicasPerDiskPartition=1
+2025-09-21 10:46:40 INFO main - logicalDiskSpaceCleanForciblyThreshold=0.8
+2025-09-21 10:46:40 INFO main - maxSlaveResendLength=268435456
+2025-09-21 10:46:40 INFO main - syncFromLastFile=false
+2025-09-21 10:46:40 INFO main - asyncLearner=false
+2025-09-21 10:46:40 INFO main - maxConsumeQueueScan=20000
+2025-09-21 10:46:40 INFO main - sampleCountThreshold=5000
+2025-09-21 10:46:40 INFO main - enableBuildConsumeQueueConcurrently=false
+2025-09-21 10:46:40 INFO main - batchDispatchRequestThreadPoolNums=16
+2025-09-21 10:46:40 INFO main - Replace, key: listenPort, value: 6888 -> 10911
+2025-09-21 10:46:40 INFO main - Looking for a resource file of name [META-INF/service/org.apache.rocketmq.store.ha.HAService] ...
+2025-09-21 10:46:40 WARN main - No resource file with name [META-INF/service/org.apache.rocketmq.store.ha.HAService] found.
+2025-09-21 10:46:42 INFO main - Set user specified name server address: localhost:9876
+2025-09-21 10:46:42 INFO main - Looking for a resource file of name [META-INF/service/org.apache.rocketmq.broker.transaction.TransactionalMessageService] ...
+2025-09-21 10:46:42 WARN main - No resource file with name [META-INF/service/org.apache.rocketmq.broker.transaction.TransactionalMessageService] found.
+2025-09-21 10:46:42 INFO main - Try to start service thread:TransactionalOpBatchService started:false lastThread:null
+2025-09-21 10:46:42 WARN main - Load default transaction message hook service: TransactionalMessageServiceImpl
+2025-09-21 10:46:42 INFO main - Looking for a resource file of name [META-INF/service/org.apache.rocketmq.broker.transaction.AbstractTransactionalMessageCheckListener] ...
+2025-09-21 10:46:42 WARN main - No resource file with name [META-INF/service/org.apache.rocketmq.broker.transaction.AbstractTransactionalMessageCheckListener] found.
+2025-09-21 10:46:42 WARN main - Load default discard message hook service: DefaultTransactionalMessageCheckListener
+2025-09-21 10:46:42 INFO main - The broker dose not enable acl
+2025-09-21 10:46:42 INFO main - Looking for a resource file of name [META-INF/service/org.apache.rocketmq.remoting.RPCHook] ...
+2025-09-21 10:46:42 WARN main - No resource file with name [META-INF/service/org.apache.rocketmq.remoting.RPCHook] found.
+2025-09-21 10:46:42 INFO main - Try to start service thread:AllocateMappedFileService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:ReputMessageService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:FlushConsumeQueueService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:FlushRealTimeService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:FlushDiskWatcher started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:CompactionService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:StoreStatsService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:DefaultAcceptSocketService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:GroupTransferService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:HAConnectionStateNotificationService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:org.apache.rocketmq.store.util.PerfCounter$Ticks started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:TimerEnqueueGetService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:TimerEnqueuePutService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:TimerDequeueWarmService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:TimerDequeueGetService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:TimerDequeueGetMessageService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:TimerDequeueGetMessageService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:TimerDequeueGetMessageService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:TimerDequeuePutMessageService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:TimerDequeuePutMessageService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:TimerDequeuePutMessageService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:TimerFlushService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:NettyEventExecutor started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:NettyEventExecutor started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:PopLongPollingService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:PopBufferMergeService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:QueueLockManager started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:PopReviveService_0 started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:PopReviveService_1 started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:PopReviveService_2 started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:PopReviveService_3 started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:PopReviveService_4 started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:PopReviveService_5 started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:PopReviveService_6 started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:PopReviveService_7 started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:TopicQueueMappingCleanService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Try to start service thread:FileWatchService started:false lastThread:null
+2025-09-21 10:46:42 INFO TopicQueueMappingCleanService - Start topic queue mapping clean service thread!
+2025-09-21 10:46:42 INFO main - Try to start service thread:PullRequestHoldService started:false lastThread:null
+2025-09-21 10:46:42 INFO FileWatchService - FileWatchService service started
+2025-09-21 10:46:42 INFO PullRequestHoldService - PullRequestHoldService service started
+2025-09-21 10:46:42 INFO main - Try to start service thread:BroadcastOffsetManager started:false lastThread:null
+2025-09-21 10:46:42 INFO main - ScheduleServiceStatus changed to true
+2025-09-21 10:46:42 INFO main - TransactionCheckService status changed to true
+2025-09-21 10:46:42 INFO main - Try to start service thread:TransactionalMessageCheckService started:false lastThread:null
+2025-09-21 10:46:42 INFO main - Set PopReviveService Status to true
+2025-09-21 10:46:42 INFO brokerOutApi_thread_1 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:46:42 INFO main - The broker[broker-a, 127.0.0.1:10911] boot success. serializeType=JSON and name server is localhost:9876
+2025-09-21 10:46:52 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 10:46:52 INFO brokerOutApi_thread_2 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:47:02 INFO HeartbeatThread_1 - new producer connected, group: CLIENT_INNER_PRODUCER channel: ClientChannelInfo [channel=[id: 0xcbf5d20c, L:/127.0.0.1:10911 - R:/127.0.0.1:47696], clientId=172.19.0.3@1758422820921, language=JAVA, version=393, lastUpdateTimestamp=1758422822140]
+2025-09-21 10:47:23 INFO brokerOutApi_thread_3 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:47:53 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 10:47:54 INFO brokerOutApi_thread_4 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:48:01 INFO main - Try to start service thread:NettyEventExecutor started:false lastThread:null
+2025-09-21 10:48:01 INFO main - Try to start service thread:FileWatchService started:false lastThread:null
+2025-09-21 10:48:01 INFO main - Try to start service thread:org.apache.rocketmq.namesrv.routeinfo.BatchUnregistrationService started:false lastThread:null
+2025-09-21 10:48:01 INFO FileWatchService - FileWatchService service started
+2025-09-21 10:48:04 INFO main - brokerConfigPath=
+2025-09-21 10:48:04 INFO main - rocketmqHome=/home/app/rocketmq
+2025-09-21 10:48:04 INFO main - namesrvAddr=localhost:9876
+2025-09-21 10:48:04 INFO main - listenPort=6888
+2025-09-21 10:48:04 INFO main - brokerIP1=127.0.0.1
+2025-09-21 10:48:04 INFO main - brokerIP2=172.19.0.2
+2025-09-21 10:48:04 INFO main - recoverConcurrently=false
+2025-09-21 10:48:04 INFO main - brokerPermission=6
+2025-09-21 10:48:04 INFO main - defaultTopicQueueNums=8
+2025-09-21 10:48:04 INFO main - autoCreateTopicEnable=true
+2025-09-21 10:48:04 INFO main - clusterTopicEnable=true
+2025-09-21 10:48:04 INFO main - brokerTopicEnable=true
+2025-09-21 10:48:04 INFO main - autoCreateSubscriptionGroup=true
+2025-09-21 10:48:04 INFO main - messageStorePlugIn=
+2025-09-21 10:48:04 INFO main - msgTraceTopicName=RMQ_SYS_TRACE_TOPIC
+2025-09-21 10:48:04 INFO main - traceTopicEnable=false
+2025-09-21 10:48:04 INFO main - sendMessageThreadPoolNums=4
+2025-09-21 10:48:04 INFO main - putMessageFutureThreadPoolNums=4
+2025-09-21 10:48:04 INFO main - pullMessageThreadPoolNums=48
+2025-09-21 10:48:04 INFO main - litePullMessageThreadPoolNums=48
+2025-09-21 10:48:04 INFO main - ackMessageThreadPoolNums=3
+2025-09-21 10:48:04 INFO main - processReplyMessageThreadPoolNums=48
+2025-09-21 10:48:04 INFO main - queryMessageThreadPoolNums=24
+2025-09-21 10:48:04 INFO main - adminBrokerThreadPoolNums=16
+2025-09-21 10:48:04 INFO main - clientManageThreadPoolNums=32
+2025-09-21 10:48:04 INFO main - consumerManageThreadPoolNums=32
+2025-09-21 10:48:04 INFO main - loadBalanceProcessorThreadPoolNums=32
+2025-09-21 10:48:04 INFO main - heartbeatThreadPoolNums=16
+2025-09-21 10:48:04 INFO main - recoverThreadPoolNums=32
+2025-09-21 10:48:04 INFO main - endTransactionThreadPoolNums=40
+2025-09-21 10:48:04 INFO main - flushConsumerOffsetInterval=5000
+2025-09-21 10:48:04 INFO main - flushConsumerOffsetHistoryInterval=60000
+2025-09-21 10:48:04 INFO main - rejectTransactionMessage=false
+2025-09-21 10:48:04 INFO main - fetchNameSrvAddrByDnsLookup=false
+2025-09-21 10:48:04 INFO main - fetchNamesrvAddrByAddressServer=false
+2025-09-21 10:48:04 INFO main - sendThreadPoolQueueCapacity=10000
+2025-09-21 10:48:04 INFO main - putThreadPoolQueueCapacity=10000
+2025-09-21 10:48:04 INFO main - pullThreadPoolQueueCapacity=100000
+2025-09-21 10:48:04 INFO main - litePullThreadPoolQueueCapacity=100000
+2025-09-21 10:48:04 INFO main - ackThreadPoolQueueCapacity=100000
+2025-09-21 10:48:04 INFO main - replyThreadPoolQueueCapacity=10000
+2025-09-21 10:48:04 INFO main - queryThreadPoolQueueCapacity=20000
+2025-09-21 10:48:04 INFO main - clientManagerThreadPoolQueueCapacity=1000000
+2025-09-21 10:48:04 INFO main - consumerManagerThreadPoolQueueCapacity=1000000
+2025-09-21 10:48:04 INFO main - heartbeatThreadPoolQueueCapacity=50000
+2025-09-21 10:48:04 INFO main - endTransactionPoolQueueCapacity=100000
+2025-09-21 10:48:04 INFO main - adminBrokerThreadPoolQueueCapacity=10000
+2025-09-21 10:48:04 INFO main - loadBalanceThreadPoolQueueCapacity=100000
+2025-09-21 10:48:04 INFO main - filterServerNums=0
+2025-09-21 10:48:04 INFO main - longPollingEnable=true
+2025-09-21 10:48:04 INFO main - shortPollingTimeMills=1000
+2025-09-21 10:48:04 INFO main - notifyConsumerIdsChangedEnable=true
+2025-09-21 10:48:04 INFO main - highSpeedMode=false
+2025-09-21 10:48:04 INFO main - commercialBaseCount=1
+2025-09-21 10:48:04 INFO main - commercialSizePerMsg=4096
+2025-09-21 10:48:04 INFO main - accountStatsEnable=true
+2025-09-21 10:48:04 INFO main - accountStatsPrintZeroValues=true
+2025-09-21 10:48:04 INFO main - transferMsgByHeap=true
+2025-09-21 10:48:04 INFO main - maxDelayTime=40
+2025-09-21 10:48:04 INFO main - regionId=DefaultRegion
+2025-09-21 10:48:04 INFO main - registerBrokerTimeoutMills=24000
+2025-09-21 10:48:04 INFO main - sendHeartbeatTimeoutMillis=1000
+2025-09-21 10:48:04 INFO main - slaveReadEnable=false
+2025-09-21 10:48:04 INFO main - disableConsumeIfConsumerReadSlowly=false
+2025-09-21 10:48:04 INFO main - consumerFallbehindThreshold=17179869184
+2025-09-21 10:48:04 INFO main - brokerFastFailureEnable=true
+2025-09-21 10:48:04 INFO main - waitTimeMillsInSendQueue=200
+2025-09-21 10:48:04 INFO main - waitTimeMillsInPullQueue=5000
+2025-09-21 10:48:04 INFO main - waitTimeMillsInLitePullQueue=5000
+2025-09-21 10:48:04 INFO main - waitTimeMillsInHeartbeatQueue=31000
+2025-09-21 10:48:04 INFO main - waitTimeMillsInTransactionQueue=3000
+2025-09-21 10:48:04 INFO main - waitTimeMillsInAckQueue=3000
+2025-09-21 10:48:04 INFO main - startAcceptSendRequestTimeStamp=0
+2025-09-21 10:48:04 INFO main - traceOn=true
+2025-09-21 10:48:04 INFO main - enableCalcFilterBitMap=false
+2025-09-21 10:48:04 INFO main - rejectPullConsumerEnable=false
+2025-09-21 10:48:04 INFO main - expectConsumerNumUseFilter=32
+2025-09-21 10:48:04 INFO main - maxErrorRateOfBloomFilter=20
+2025-09-21 10:48:04 INFO main - filterDataCleanTimeSpan=86400000
+2025-09-21 10:48:04 INFO main - filterSupportRetry=false
+2025-09-21 10:48:04 INFO main - enablePropertyFilter=false
+2025-09-21 10:48:04 INFO main - compressedRegister=false
+2025-09-21 10:48:04 INFO main - forceRegister=true
+2025-09-21 10:48:04 INFO main - registerNameServerPeriod=30000
+2025-09-21 10:48:04 INFO main - brokerHeartbeatInterval=1000
+2025-09-21 10:48:04 INFO main - brokerNotActiveTimeoutMillis=10000
+2025-09-21 10:48:04 INFO main - enableNetWorkFlowControl=false
+2025-09-21 10:48:04 INFO main - enableBroadcastOffsetStore=true
+2025-09-21 10:48:04 INFO main - broadcastOffsetExpireSecond=120
+2025-09-21 10:48:04 INFO main - broadcastOffsetExpireMaxSecond=300
+2025-09-21 10:48:04 INFO main - popPollingSize=1024
+2025-09-21 10:48:04 INFO main - popPollingMapSize=100000
+2025-09-21 10:48:04 INFO main - maxPopPollingSize=100000
+2025-09-21 10:48:04 INFO main - reviveQueueNum=8
+2025-09-21 10:48:04 INFO main - reviveInterval=1000
+2025-09-21 10:48:04 INFO main - reviveMaxSlow=3
+2025-09-21 10:48:04 INFO main - reviveScanTime=10000
+2025-09-21 10:48:04 INFO main - enableSkipLongAwaitingAck=false
+2025-09-21 10:48:04 INFO main - reviveAckWaitMs=180000
+2025-09-21 10:48:04 INFO main - enablePopLog=false
+2025-09-21 10:48:04 INFO main - enablePopBufferMerge=false
+2025-09-21 10:48:04 INFO main - popCkStayBufferTime=10000
+2025-09-21 10:48:04 INFO main - popCkStayBufferTimeOut=3000
+2025-09-21 10:48:04 INFO main - popCkMaxBufferSize=200000
+2025-09-21 10:48:04 INFO main - popCkOffsetMaxQueueSize=20000
+2025-09-21 10:48:04 INFO main - enableNotifyAfterPopOrderLockRelease=true
+2025-09-21 10:48:04 INFO main - realTimeNotifyConsumerChange=true
+2025-09-21 10:48:04 INFO main - litePullMessageEnable=true
+2025-09-21 10:48:04 INFO main - syncBrokerMemberGroupPeriod=1000
+2025-09-21 10:48:04 INFO main - loadBalancePollNameServerInterval=30000
+2025-09-21 10:48:04 INFO main - cleanOfflineBrokerInterval=30000
+2025-09-21 10:48:04 INFO main - serverLoadBalancerEnable=true
+2025-09-21 10:48:04 INFO main - defaultMessageRequestMode=PULL
+2025-09-21 10:48:04 INFO main - defaultPopShareQueueNum=-1
+2025-09-21 10:48:04 INFO main - transactionTimeOut=6000
+2025-09-21 10:48:04 INFO main - transactionCheckMax=15
+2025-09-21 10:48:04 INFO main - transactionCheckInterval=60000
+2025-09-21 10:48:04 INFO main - transactionOpMsgMaxSize=4096
+2025-09-21 10:48:04 INFO main - transactionOpBatchInterval=3000
+2025-09-21 10:48:04 INFO main - aclEnable=false
+2025-09-21 10:48:04 INFO main - storeReplyMessageEnable=true
+2025-09-21 10:48:04 INFO main - enableDetailStat=true
+2025-09-21 10:48:04 INFO main - autoDeleteUnusedStats=false
+2025-09-21 10:48:04 INFO main - isolateLogEnable=false
+2025-09-21 10:48:04 INFO main - forwardTimeout=3000
+2025-09-21 10:48:04 INFO main - enableSlaveActingMaster=false
+2025-09-21 10:48:04 INFO main - enableRemoteEscape=false
+2025-09-21 10:48:04 INFO main - skipPreOnline=false
+2025-09-21 10:48:04 INFO main - asyncSendEnable=true
+2025-09-21 10:48:04 INFO main - useServerSideResetOffset=false
+2025-09-21 10:48:04 INFO main - consumerOffsetUpdateVersionStep=500
+2025-09-21 10:48:04 INFO main - delayOffsetUpdateVersionStep=200
+2025-09-21 10:48:04 INFO main - lockInStrictMode=false
+2025-09-21 10:48:04 INFO main - compatibleWithOldNameSrv=true
+2025-09-21 10:48:04 INFO main - enableControllerMode=false
+2025-09-21 10:48:04 INFO main - controllerAddr=
+2025-09-21 10:48:04 INFO main - fetchControllerAddrByDnsLookup=false
+2025-09-21 10:48:04 INFO main - syncBrokerMetadataPeriod=5000
+2025-09-21 10:48:04 INFO main - checkSyncStateSetPeriod=5000
+2025-09-21 10:48:04 INFO main - syncControllerMetadataPeriod=10000
+2025-09-21 10:48:04 INFO main - controllerHeartBeatTimeoutMills=10000
+2025-09-21 10:48:04 INFO main - validateSystemTopicWhenUpdateTopic=true
+2025-09-21 10:48:04 INFO main - brokerElectionPriority=2147483647
+2025-09-21 10:48:04 INFO main - metricsExporterType=DISABLE
+2025-09-21 10:48:04 INFO main - metricsGrpcExporterTarget=
+2025-09-21 10:48:04 INFO main - metricsGrpcExporterHeader=
+2025-09-21 10:48:04 INFO main - metricGrpcExporterTimeOutInMills=3000
+2025-09-21 10:48:04 INFO main - metricGrpcExporterIntervalInMills=60000
+2025-09-21 10:48:04 INFO main - metricsPromExporterPort=5557
+2025-09-21 10:48:04 INFO main - metricsPromExporterHost=
+2025-09-21 10:48:04 INFO main - metricsLabel=
+2025-09-21 10:48:04 INFO main - metricsInDelta=false
+2025-09-21 10:48:04 INFO main - channelExpiredTimeout=120000
+2025-09-21 10:48:04 INFO main - subscriptionExpiredTimeout=600000
+2025-09-21 10:48:04 INFO main - estimateAccumulation=true
+2025-09-21 10:48:04 INFO main - bindAddress=0.0.0.0
+2025-09-21 10:48:04 INFO main - listenPort=10911
+2025-09-21 10:48:04 INFO main - serverWorkerThreads=8
+2025-09-21 10:48:04 INFO main - serverCallbackExecutorThreads=0
+2025-09-21 10:48:04 INFO main - serverSelectorThreads=3
+2025-09-21 10:48:04 INFO main - serverOnewaySemaphoreValue=256
+2025-09-21 10:48:04 INFO main - serverAsyncSemaphoreValue=64
+2025-09-21 10:48:04 INFO main - serverChannelMaxIdleTimeSeconds=120
+2025-09-21 10:48:04 INFO main - serverSocketSndBufSize=0
+2025-09-21 10:48:04 INFO main - serverSocketRcvBufSize=0
+2025-09-21 10:48:04 INFO main - writeBufferHighWaterMark=0
+2025-09-21 10:48:04 INFO main - writeBufferLowWaterMark=0
+2025-09-21 10:48:04 INFO main - serverSocketBacklog=1024
+2025-09-21 10:48:04 INFO main - serverPooledByteBufAllocatorEnable=true
+2025-09-21 10:48:04 INFO main - useEpollNativeSelector=false
+2025-09-21 10:48:04 INFO main - clientWorkerThreads=4
+2025-09-21 10:48:04 INFO main - clientCallbackExecutorThreads=16
+2025-09-21 10:48:04 INFO main - clientOnewaySemaphoreValue=65535
+2025-09-21 10:48:04 INFO main - clientAsyncSemaphoreValue=65535
+2025-09-21 10:48:04 INFO main - connectTimeoutMillis=3000
+2025-09-21 10:48:04 INFO main - channelNotActiveInterval=60000
+2025-09-21 10:48:04 INFO main - clientChannelMaxIdleTimeSeconds=120
+2025-09-21 10:48:04 INFO main - clientSocketSndBufSize=0
+2025-09-21 10:48:04 INFO main - clientSocketRcvBufSize=0
+2025-09-21 10:48:04 INFO main - clientPooledByteBufAllocatorEnable=false
+2025-09-21 10:48:04 INFO main - clientCloseSocketIfTimeout=true
+2025-09-21 10:48:04 INFO main - useTLS=false
+2025-09-21 10:48:04 INFO main - socksProxyConfig={}
+2025-09-21 10:48:04 INFO main - writeBufferHighWaterMark=0
+2025-09-21 10:48:04 INFO main - writeBufferLowWaterMark=0
+2025-09-21 10:48:04 INFO main - disableCallbackExecutor=false
+2025-09-21 10:48:04 INFO main - disableNettyWorkerGroup=false
+2025-09-21 10:48:04 INFO main - storePathRootDir=/home/app/data/rocketmq/store
+2025-09-21 10:48:04 INFO main - storePathCommitLog=
+2025-09-21 10:48:04 INFO main - storePathDLedgerCommitLog=
+2025-09-21 10:48:04 INFO main - storePathEpochFile=/home/app/store/epochFileCheckpoint
+2025-09-21 10:48:04 INFO main - readOnlyCommitLogStorePaths=
+2025-09-21 10:48:04 INFO main - mappedFileSizeCommitLog=1073741824
+2025-09-21 10:48:04 INFO main - compactionMappedFileSize=104857600
+2025-09-21 10:48:04 INFO main - compactionCqMappedFileSize=10485760
+2025-09-21 10:48:04 INFO main - compactionScheduleInternal=900000
+2025-09-21 10:48:04 INFO main - maxOffsetMapSize=104857600
+2025-09-21 10:48:04 INFO main - compactionThreadNum=0
+2025-09-21 10:48:04 INFO main - enableCompaction=true
+2025-09-21 10:48:04 INFO main - mappedFileSizeTimerLog=104857600
+2025-09-21 10:48:04 INFO main - timerPrecisionMs=1000
+2025-09-21 10:48:04 INFO main - timerRollWindowSlot=172800
+2025-09-21 10:48:04 INFO main - timerFlushIntervalMs=1000
+2025-09-21 10:48:04 INFO main - timerGetMessageThreadNum=3
+2025-09-21 10:48:04 INFO main - timerPutMessageThreadNum=3
+2025-09-21 10:48:04 INFO main - timerEnableDisruptor=false
+2025-09-21 10:48:04 INFO main - timerEnableCheckMetrics=true
+2025-09-21 10:48:04 INFO main - timerInterceptDelayLevel=false
+2025-09-21 10:48:04 INFO main - timerMaxDelaySec=259200
+2025-09-21 10:48:04 INFO main - timerWheelEnable=true
+2025-09-21 10:48:04 INFO main - disappearTimeAfterStart=-1
+2025-09-21 10:48:04 INFO main - timerStopEnqueue=false
+2025-09-21 10:48:04 INFO main - timerCheckMetricsWhen=05
+2025-09-21 10:48:04 INFO main - timerSkipUnknownError=false
+2025-09-21 10:48:04 INFO main - timerWarmEnable=false
+2025-09-21 10:48:04 INFO main - timerStopDequeue=false
+2025-09-21 10:48:04 INFO main - timerCongestNumEachSlot=2147483647
+2025-09-21 10:48:04 INFO main - timerMetricSmallThreshold=1000000
+2025-09-21 10:48:04 INFO main - timerProgressLogIntervalMs=10000
+2025-09-21 10:48:04 INFO main - mappedFileSizeConsumeQueue=6000000
+2025-09-21 10:48:04 INFO main - enableConsumeQueueExt=false
+2025-09-21 10:48:04 INFO main - mappedFileSizeConsumeQueueExt=50331648
+2025-09-21 10:48:04 INFO main - mapperFileSizeBatchConsumeQueue=13800000
+2025-09-21 10:48:04 INFO main - bitMapLengthConsumeQueueExt=64
+2025-09-21 10:48:04 INFO main - flushIntervalCommitLog=500
+2025-09-21 10:48:04 INFO main - commitIntervalCommitLog=200
+2025-09-21 10:48:04 INFO main - maxRecoveryCommitlogFiles=30
+2025-09-21 10:48:04 INFO main - diskSpaceWarningLevelRatio=90
+2025-09-21 10:48:04 INFO main - diskSpaceCleanForciblyRatio=85
+2025-09-21 10:48:04 INFO main - useReentrantLockWhenPutMessage=true
+2025-09-21 10:48:04 INFO main - flushCommitLogTimed=true
+2025-09-21 10:48:04 INFO main - flushIntervalConsumeQueue=1000
+2025-09-21 10:48:04 INFO main - cleanResourceInterval=10000
+2025-09-21 10:48:04 INFO main - deleteCommitLogFilesInterval=100
+2025-09-21 10:48:04 INFO main - deleteConsumeQueueFilesInterval=100
+2025-09-21 10:48:04 INFO main - destroyMapedFileIntervalForcibly=120000
+2025-09-21 10:48:04 INFO main - redeleteHangedFileInterval=120000
+2025-09-21 10:48:04 INFO main - deleteWhen=04
+2025-09-21 10:48:04 INFO main - diskMaxUsedSpaceRatio=75
+2025-09-21 10:48:04 INFO main - fileReservedTime=48
+2025-09-21 10:48:04 INFO main - deleteFileBatchMax=10
+2025-09-21 10:48:04 INFO main - putMsgIndexHightWater=600000
+2025-09-21 10:48:04 INFO main - maxMessageSize=4194304
+2025-09-21 10:48:04 INFO main - checkCRCOnRecover=true
+2025-09-21 10:48:04 INFO main - flushCommitLogLeastPages=4
+2025-09-21 10:48:04 INFO main - commitCommitLogLeastPages=4
+2025-09-21 10:48:04 INFO main - flushLeastPagesWhenWarmMapedFile=4096
+2025-09-21 10:48:04 INFO main - flushConsumeQueueLeastPages=2
+2025-09-21 10:48:04 INFO main - flushCommitLogThoroughInterval=10000
+2025-09-21 10:48:04 INFO main - commitCommitLogThoroughInterval=200
+2025-09-21 10:48:04 INFO main - flushConsumeQueueThoroughInterval=60000
+2025-09-21 10:48:04 INFO main - maxTransferBytesOnMessageInMemory=262144
+2025-09-21 10:48:04 INFO main - maxTransferCountOnMessageInMemory=32
+2025-09-21 10:48:04 INFO main - maxTransferBytesOnMessageInDisk=65536
+2025-09-21 10:48:04 INFO main - maxTransferCountOnMessageInDisk=8
+2025-09-21 10:48:04 INFO main - accessMessageInMemoryMaxRatio=40
+2025-09-21 10:48:04 INFO main - messageIndexEnable=true
+2025-09-21 10:48:04 INFO main - maxHashSlotNum=5000000
+2025-09-21 10:48:04 INFO main - maxIndexNum=20000000
+2025-09-21 10:48:04 INFO main - maxMsgsNumBatch=64
+2025-09-21 10:48:04 INFO main - messageIndexSafe=false
+2025-09-21 10:48:04 INFO main - haListenPort=10912
+2025-09-21 10:48:04 INFO main - haSendHeartbeatInterval=5000
+2025-09-21 10:48:04 INFO main - haHousekeepingInterval=20000
+2025-09-21 10:48:04 INFO main - haTransferBatchSize=32768
+2025-09-21 10:48:04 INFO main - haMasterAddress=
+2025-09-21 10:48:04 INFO main - haMaxGapNotInSync=268435456
+2025-09-21 10:48:04 INFO main - brokerRole=ASYNC_MASTER
+2025-09-21 10:48:04 INFO main - flushDiskType=ASYNC_FLUSH
+2025-09-21 10:48:04 INFO main - syncFlushTimeout=5000
+2025-09-21 10:48:04 INFO main - putMessageTimeout=8000
+2025-09-21 10:48:04 INFO main - slaveTimeout=3000
+2025-09-21 10:48:04 INFO main - messageDelayLevel=1s 5s 10s 30s 1m 2m 3m 4m 5m 6m 7m 8m 9m 10m 20m 30m 1h 2h
+2025-09-21 10:48:04 INFO main - flushDelayOffsetInterval=10000
+2025-09-21 10:48:04 INFO main - cleanFileForciblyEnable=true
+2025-09-21 10:48:04 INFO main - warmMapedFileEnable=false
+2025-09-21 10:48:04 INFO main - offsetCheckInSlave=false
+2025-09-21 10:48:04 INFO main - debugLockEnable=false
+2025-09-21 10:48:04 INFO main - duplicationEnable=false
+2025-09-21 10:48:04 INFO main - diskFallRecorded=true
+2025-09-21 10:48:04 INFO main - osPageCacheBusyTimeOutMills=1000
+2025-09-21 10:48:04 INFO main - defaultQueryMaxNum=32
+2025-09-21 10:48:04 INFO main - transientStorePoolEnable=false
+2025-09-21 10:48:04 INFO main - transientStorePoolSize=5
+2025-09-21 10:48:04 INFO main - fastFailIfNoBufferInStorePool=false
+2025-09-21 10:48:04 INFO main - enableDLegerCommitLog=false
+2025-09-21 10:48:04 INFO main - dLegerGroup=
+2025-09-21 10:48:04 INFO main - dLegerPeers=
+2025-09-21 10:48:04 INFO main - dLegerSelfId=
+2025-09-21 10:48:04 INFO main - preferredLeaderId=
+2025-09-21 10:48:04 INFO main - isEnableBatchPush=false
+2025-09-21 10:48:04 INFO main - enableScheduleMessageStats=true
+2025-09-21 10:48:04 INFO main - enableLmq=false
+2025-09-21 10:48:04 INFO main - enableMultiDispatch=false
+2025-09-21 10:48:04 INFO main - maxLmqConsumeQueueNum=20000
+2025-09-21 10:48:04 INFO main - enableScheduleAsyncDeliver=false
+2025-09-21 10:48:04 INFO main - scheduleAsyncDeliverMaxPendingLimit=2000
+2025-09-21 10:48:04 INFO main - scheduleAsyncDeliverMaxResendNum2Blocked=3
+2025-09-21 10:48:04 INFO main - maxBatchDeleteFilesNum=50
+2025-09-21 10:48:04 INFO main - dispatchCqThreads=10
+2025-09-21 10:48:04 INFO main - dispatchCqCacheNum=4096
+2025-09-21 10:48:04 INFO main - enableAsyncReput=true
+2025-09-21 10:48:04 INFO main - recheckReputOffsetFromCq=false
+2025-09-21 10:48:04 INFO main - maxTopicLength=127
+2025-09-21 10:48:04 INFO main - autoMessageVersionOnTopicLen=true
+2025-09-21 10:48:04 INFO main - travelCqFileNumWhenGetMessage=1
+2025-09-21 10:48:04 INFO main - correctLogicMinOffsetSleepInterval=1
+2025-09-21 10:48:04 INFO main - correctLogicMinOffsetForceInterval=300000
+2025-09-21 10:48:04 INFO main - mappedFileSwapEnable=true
+2025-09-21 10:48:04 INFO main - commitLogForceSwapMapInterval=43200000
+2025-09-21 10:48:04 INFO main - commitLogSwapMapInterval=3600000
+2025-09-21 10:48:04 INFO main - commitLogSwapMapReserveFileNum=100
+2025-09-21 10:48:04 INFO main - logicQueueForceSwapMapInterval=43200000
+2025-09-21 10:48:04 INFO main - logicQueueSwapMapInterval=3600000
+2025-09-21 10:48:04 INFO main - cleanSwapedMapInterval=300000
+2025-09-21 10:48:04 INFO main - logicQueueSwapMapReserveFileNum=20
+2025-09-21 10:48:04 INFO main - searchBcqByCacheEnable=true
+2025-09-21 10:48:04 INFO main - dispatchFromSenderThread=false
+2025-09-21 10:48:04 INFO main - wakeCommitWhenPutMessage=true
+2025-09-21 10:48:04 INFO main - wakeFlushWhenPutMessage=false
+2025-09-21 10:48:04 INFO main - enableCleanExpiredOffset=false
+2025-09-21 10:48:04 INFO main - maxAsyncPutMessageRequests=5000
+2025-09-21 10:48:04 INFO main - pullBatchMaxMessageCount=160
+2025-09-21 10:48:04 INFO main - totalReplicas=1
+2025-09-21 10:48:04 INFO main - inSyncReplicas=1
+2025-09-21 10:48:04 INFO main - minInSyncReplicas=1
+2025-09-21 10:48:04 INFO main - allAckInSyncStateSet=false
+2025-09-21 10:48:04 INFO main - enableAutoInSyncReplicas=false
+2025-09-21 10:48:04 INFO main - haFlowControlEnable=false
+2025-09-21 10:48:04 INFO main - maxHaTransferByteInSecond=104857600
+2025-09-21 10:48:04 INFO main - haMaxTimeSlaveNotCatchup=15000
+2025-09-21 10:48:04 INFO main - syncMasterFlushOffsetWhenStartup=false
+2025-09-21 10:48:04 INFO main - maxChecksumRange=1073741824
+2025-09-21 10:48:04 INFO main - Replace, key: listenPort, value: 6888 -> 10911
+2025-09-21 10:48:04 INFO main - load exist local topic, TopicConfig [topicName=RMQ_SYS_TRANS_HALF_TOPIC, readQueueNums=1, writeQueueNums=1, perm=RW-, topicFilterType=SINGLE_TAG, topicSysFlag=0, order=false, attributes={}]
+2025-09-21 10:48:04 INFO main - load exist local topic, TopicConfig [topicName=BenchmarkTest, readQueueNums=1024, writeQueueNums=1024, perm=RW-, topicFilterType=SINGLE_TAG, topicSysFlag=0, order=false, attributes={}]
+2025-09-21 10:48:04 INFO main - load exist local topic, TopicConfig [topicName=OFFSET_MOVED_EVENT, readQueueNums=1, writeQueueNums=1, perm=RW-, topicFilterType=SINGLE_TAG, topicSysFlag=0, order=false, attributes={}]
+2025-09-21 10:48:04 INFO main - load exist local topic, TopicConfig [topicName=TBW102, readQueueNums=8, writeQueueNums=8, perm=RWX, topicFilterType=SINGLE_TAG, topicSysFlag=0, order=false, attributes={}]
+2025-09-21 10:48:04 INFO main - load exist local topic, TopicConfig [topicName=rmq_sys_REVIVE_LOG_DefaultCluster, readQueueNums=8, writeQueueNums=8, perm=RW-, topicFilterType=SINGLE_TAG, topicSysFlag=0, order=false, attributes={}]
+2025-09-21 10:48:04 INFO main - load exist local topic, TopicConfig [topicName=SELF_TEST_TOPIC, readQueueNums=1, writeQueueNums=1, perm=RW-, topicFilterType=SINGLE_TAG, topicSysFlag=0, order=false, attributes={}]
+2025-09-21 10:48:04 INFO main - load exist local topic, TopicConfig [topicName=DefaultCluster, readQueueNums=16, writeQueueNums=16, perm=RWX, topicFilterType=SINGLE_TAG, topicSysFlag=0, order=false, attributes={}]
+2025-09-21 10:48:04 INFO main - load exist local topic, TopicConfig [topicName=SCHEDULE_TOPIC_XXXX, readQueueNums=18, writeQueueNums=18, perm=RW-, topicFilterType=SINGLE_TAG, topicSysFlag=0, order=false, attributes={}]
+2025-09-21 10:48:04 INFO main - load exist local topic, TopicConfig [topicName=DefaultCluster_REPLY_TOPIC, readQueueNums=1, writeQueueNums=1, perm=RW-, topicFilterType=SINGLE_TAG, topicSysFlag=0, order=false, attributes={}]
+2025-09-21 10:48:04 INFO main - load exist local topic, TopicConfig [topicName=rmq_sys_SYNC_BROKER_MEMBER_broker-a, readQueueNums=1, writeQueueNums=1, perm=--X, topicFilterType=SINGLE_TAG, topicSysFlag=0, order=false, attributes={}]
+2025-09-21 10:48:04 INFO main - load exist local topic, TopicConfig [topicName=RMQ_SYS_TRANS_OP_HALF_TOPIC, readQueueNums=1, writeQueueNums=1, perm=RW-, topicFilterType=SINGLE_TAG, topicSysFlag=0, order=false, attributes={}]
+2025-09-21 10:48:04 INFO main - load exist local topic, TopicConfig [topicName=broker-a, readQueueNums=1, writeQueueNums=1, perm=RWX, topicFilterType=SINGLE_TAG, topicSysFlag=0, order=false, attributes={}]
+2025-09-21 10:48:04 INFO main - load /home/app/data/rocketmq/store/config/topics.json OK
+2025-09-21 10:48:04 INFO main - load /home/app/data/rocketmq/store/config/consumerOffset.json OK
+2025-09-21 10:48:04 INFO main - load /home/app/data/rocketmq/store/config/consumerFilter.json OK
+2025-09-21 10:48:04 INFO main - load /home/app/data/rocketmq/store/config/consumerOrderInfo.json OK
+2025-09-21 10:48:04 INFO main - Looking for a resource file of name [META-INF/service/org.apache.rocketmq.store.ha.HAService] ...
+2025-09-21 10:48:04 WARN main - No resource file with name [META-INF/service/org.apache.rocketmq.store.ha.HAService] found.
+2025-09-21 10:48:05 INFO main - load /home/app/data/rocketmq/store/config/timermetrics OK
+2025-09-21 10:48:05 INFO main - load /home/app/data/rocketmq/store/config/delayOffset.json OK
+2025-09-21 10:48:06 INFO main - Set user specified name server address: localhost:9876
+2025-09-21 10:48:06 INFO main - Looking for a resource file of name [META-INF/service/org.apache.rocketmq.broker.transaction.TransactionalMessageService] ...
+2025-09-21 10:48:06 WARN main - No resource file with name [META-INF/service/org.apache.rocketmq.broker.transaction.TransactionalMessageService] found.
+2025-09-21 10:48:06 INFO main - Try to start service thread:TransactionalOpBatchService started:false lastThread:null
+2025-09-21 10:48:06 WARN main - Load default transaction message hook service: TransactionalMessageServiceImpl
+2025-09-21 10:48:06 INFO main - Looking for a resource file of name [META-INF/service/org.apache.rocketmq.broker.transaction.AbstractTransactionalMessageCheckListener] ...
+2025-09-21 10:48:06 WARN main - No resource file with name [META-INF/service/org.apache.rocketmq.broker.transaction.AbstractTransactionalMessageCheckListener] found.
+2025-09-21 10:48:06 WARN main - Load default discard message hook service: DefaultTransactionalMessageCheckListener
+2025-09-21 10:48:06 INFO main - The broker dose not enable acl
+2025-09-21 10:48:06 INFO main - Looking for a resource file of name [META-INF/service/org.apache.rocketmq.remoting.RPCHook] ...
+2025-09-21 10:48:06 WARN main - No resource file with name [META-INF/service/org.apache.rocketmq.remoting.RPCHook] found.
+2025-09-21 10:48:06 INFO main - Try to start service thread:AllocateMappedFileService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:ReputMessageService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:FlushConsumeQueueService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:FlushRealTimeService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:FlushDiskWatcher started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:CompactionService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:StoreStatsService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:DefaultAcceptSocketService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:GroupTransferService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:HAConnectionStateNotificationService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:org.apache.rocketmq.store.util.PerfCounter$Ticks started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:TimerEnqueueGetService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:TimerEnqueuePutService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:TimerDequeueWarmService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:TimerDequeueGetService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:TimerDequeueGetMessageService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:TimerDequeueGetMessageService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:TimerDequeueGetMessageService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:TimerDequeuePutMessageService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:TimerDequeuePutMessageService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:TimerDequeuePutMessageService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:TimerFlushService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:NettyEventExecutor started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:NettyEventExecutor started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:PopLongPollingService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:PopBufferMergeService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:QueueLockManager started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:PopReviveService_0 started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:PopReviveService_1 started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:PopReviveService_2 started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:PopReviveService_3 started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:PopReviveService_4 started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:PopReviveService_5 started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:PopReviveService_6 started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:PopReviveService_7 started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:TopicQueueMappingCleanService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Try to start service thread:FileWatchService started:false lastThread:null
+2025-09-21 10:48:06 INFO TopicQueueMappingCleanService - Start topic queue mapping clean service thread!
+2025-09-21 10:48:06 INFO main - Try to start service thread:PullRequestHoldService started:false lastThread:null
+2025-09-21 10:48:06 INFO FileWatchService - FileWatchService service started
+2025-09-21 10:48:06 INFO PullRequestHoldService - PullRequestHoldService service started
+2025-09-21 10:48:06 INFO main - Try to start service thread:BroadcastOffsetManager started:false lastThread:null
+2025-09-21 10:48:06 INFO main - ScheduleServiceStatus changed to true
+2025-09-21 10:48:06 INFO main - load /home/app/data/rocketmq/store/config/delayOffset.json OK
+2025-09-21 10:48:06 INFO main - TransactionCheckService status changed to true
+2025-09-21 10:48:06 INFO main - Try to start service thread:TransactionalMessageCheckService started:false lastThread:null
+2025-09-21 10:48:06 INFO main - Set PopReviveService Status to true
+2025-09-21 10:48:06 INFO brokerOutApi_thread_1 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:48:06 INFO main - The broker[broker-a, 127.0.0.1:10911] boot success. serializeType=JSON and name server is localhost:9876
+2025-09-21 10:48:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 10:48:16 INFO brokerOutApi_thread_2 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:48:31 INFO HeartbeatThread_1 - new producer connected, group: CLIENT_INNER_PRODUCER channel: ClientChannelInfo [channel=[id: 0xbb1bd655, L:/127.0.0.1:10911 - R:/127.0.0.1:32828], clientId=172.19.0.2@1758422910179, language=JAVA, version=393, lastUpdateTimestamp=1758422911384]
+2025-09-21 10:48:46 INFO brokerOutApi_thread_3 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:49:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 10:49:16 INFO brokerOutApi_thread_4 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:49:46 INFO brokerOutApi_thread_1 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:50:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 10:50:16 INFO brokerOutApi_thread_2 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:50:46 INFO brokerOutApi_thread_3 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:51:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 10:51:16 INFO brokerOutApi_thread_4 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:51:46 INFO brokerOutApi_thread_1 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:52:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 10:52:16 INFO brokerOutApi_thread_2 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:52:46 INFO brokerOutApi_thread_3 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:53:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 10:53:16 INFO brokerOutApi_thread_4 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:53:46 INFO brokerOutApi_thread_1 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:54:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 10:54:16 INFO brokerOutApi_thread_2 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:54:46 INFO brokerOutApi_thread_3 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:55:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 10:55:16 INFO brokerOutApi_thread_4 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:55:46 INFO brokerOutApi_thread_1 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:56:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 10:56:16 INFO brokerOutApi_thread_2 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:56:46 INFO brokerOutApi_thread_3 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:57:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 10:57:16 INFO brokerOutApi_thread_4 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:57:46 INFO brokerOutApi_thread_1 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:58:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 10:58:16 INFO brokerOutApi_thread_2 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:58:46 INFO brokerOutApi_thread_3 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:59:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 10:59:16 INFO brokerOutApi_thread_4 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 10:59:46 INFO brokerOutApi_thread_1 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 11:00:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 11:00:16 INFO brokerOutApi_thread_2 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 11:00:46 INFO brokerOutApi_thread_3 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 11:01:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 11:01:16 INFO brokerOutApi_thread_4 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 11:01:46 INFO brokerOutApi_thread_1 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 11:02:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 11:02:16 INFO brokerOutApi_thread_2 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 11:02:46 INFO brokerOutApi_thread_3 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 11:03:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 11:03:16 INFO brokerOutApi_thread_4 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 11:03:46 INFO brokerOutApi_thread_1 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 11:04:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 11:04:16 INFO brokerOutApi_thread_2 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 11:04:46 INFO brokerOutApi_thread_3 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 11:05:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 11:05:16 INFO brokerOutApi_thread_4 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 11:05:46 INFO brokerOutApi_thread_1 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 11:06:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 11:06:16 INFO brokerOutApi_thread_2 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 11:06:46 INFO brokerOutApi_thread_3 - Registering current broker to name server completed. TargetHost=localhost:9876
+2025-09-21 11:07:16 INFO BrokerControllerScheduledThread1 - Dispatch task fall behind commit log 0bytes
+2025-09-21 11:07:16 INFO brokerOutApi_thread_4 - Registering current broker to name server completed. TargetHost=localhost:9876

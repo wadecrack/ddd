@@ -1,0 +1,1 @@
+package cn.bugstack.ddd.infrastructure.gateway.adapter;

@@ -1,0 +1,268 @@
+2025-09-21 10:46:36 INFO main - Server is running in TLS permissive mode
+2025-09-21 10:46:36 INFO main - Tls config file doesn't exist, skip it
+2025-09-21 10:46:36 INFO main - Log the final used tls related configuration
+2025-09-21 10:46:36 INFO main - tls.test.mode.enable = true
+2025-09-21 10:46:36 INFO main - tls.server.need.client.auth = none
+2025-09-21 10:46:36 INFO main - tls.server.keyPath = null
+2025-09-21 10:46:36 INFO main - tls.server.keyPassword = null
+2025-09-21 10:46:36 INFO main - tls.server.certPath = null
+2025-09-21 10:46:36 INFO main - tls.server.authClient = false
+2025-09-21 10:46:36 INFO main - tls.server.trustCertPath = null
+2025-09-21 10:46:36 INFO main - tls.client.keyPath = null
+2025-09-21 10:46:36 INFO main - tls.client.keyPassword = null
+2025-09-21 10:46:36 INFO main - tls.client.certPath = null
+2025-09-21 10:46:36 INFO main - tls.client.authServer = false
+2025-09-21 10:46:36 INFO main - tls.client.trustCertPath = null
+2025-09-21 10:46:37 INFO main - Using OpenSSL provider
+2025-09-21 10:46:37 INFO main - SSLContext created for server
+2025-09-21 10:46:37 INFO main - RemotingServer started, listening 0.0.0.0:9876
+2025-09-21 10:46:37 INFO NettyEventExecutor - NettyEventExecutor service started
+2025-09-21 10:46:37 INFO main - name server address updated. NEW : [172.19.0.3:9876] , OLD: null
+2025-09-21 10:46:37 INFO NettyClientScan_thread_1 - createChannel: begin to connect remote host[172.19.0.3:9876] asynchronously
+2025-09-21 10:46:37 INFO NettyClientWorkerThread_1 - NETTY CLIENT PIPELINE: CONNECT  UNKNOWN => 172.19.0.3:9876
+2025-09-21 10:46:37 INFO NettyClientScan_thread_1 - createChannel: connect remote host[172.19.0.3:9876] success, AbstractBootstrap$PendingRegistrationPromise@5d26b3e6(success)
+2025-09-21 10:46:37 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelRegistered 172.19.0.3:35382
+2025-09-21 10:46:37 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelActive, the channel[172.19.0.3:35382]
+2025-09-21 10:46:41 INFO main - Server is running in TLS permissive mode
+2025-09-21 10:46:41 INFO main - Tls config file doesn't exist, skip it
+2025-09-21 10:46:41 INFO main - Log the final used tls related configuration
+2025-09-21 10:46:41 INFO main - tls.test.mode.enable = true
+2025-09-21 10:46:41 INFO main - tls.server.need.client.auth = none
+2025-09-21 10:46:41 INFO main - tls.server.keyPath = null
+2025-09-21 10:46:41 INFO main - tls.server.keyPassword = null
+2025-09-21 10:46:41 INFO main - tls.server.certPath = null
+2025-09-21 10:46:41 INFO main - tls.server.authClient = false
+2025-09-21 10:46:41 INFO main - tls.server.trustCertPath = null
+2025-09-21 10:46:41 INFO main - tls.client.keyPath = null
+2025-09-21 10:46:41 INFO main - tls.client.keyPassword = null
+2025-09-21 10:46:41 INFO main - tls.client.certPath = null
+2025-09-21 10:46:41 INFO main - tls.client.authServer = false
+2025-09-21 10:46:41 INFO main - tls.client.trustCertPath = null
+2025-09-21 10:46:42 INFO main - Using OpenSSL provider
+2025-09-21 10:46:42 INFO main - SSLContext created for server
+2025-09-21 10:46:42 INFO main - Server is running in TLS permissive mode
+2025-09-21 10:46:42 INFO main - Tls config file doesn't exist, skip it
+2025-09-21 10:46:42 INFO main - Log the final used tls related configuration
+2025-09-21 10:46:42 INFO main - tls.test.mode.enable = true
+2025-09-21 10:46:42 INFO main - tls.server.need.client.auth = none
+2025-09-21 10:46:42 INFO main - tls.server.keyPath = null
+2025-09-21 10:46:42 INFO main - tls.server.keyPassword = null
+2025-09-21 10:46:42 INFO main - tls.server.certPath = null
+2025-09-21 10:46:42 INFO main - tls.server.authClient = false
+2025-09-21 10:46:42 INFO main - tls.server.trustCertPath = null
+2025-09-21 10:46:42 INFO main - tls.client.keyPath = null
+2025-09-21 10:46:42 INFO main - tls.client.keyPassword = null
+2025-09-21 10:46:42 INFO main - tls.client.certPath = null
+2025-09-21 10:46:42 INFO main - tls.client.authServer = false
+2025-09-21 10:46:42 INFO main - tls.client.trustCertPath = null
+2025-09-21 10:46:42 INFO main - Using OpenSSL provider
+2025-09-21 10:46:42 INFO main - SSLContext created for server
+2025-09-21 10:46:42 INFO main - name server address updated. NEW : [localhost:9876] , OLD: null
+2025-09-21 10:46:42 INFO NettyClientScan_thread_1 - createChannel: begin to connect remote host[localhost:9876] asynchronously
+2025-09-21 10:46:42 INFO main - RemotingServer started, listening 0.0.0.0:10911
+2025-09-21 10:46:42 INFO NettyEventExecutor - NettyEventExecutor service started
+2025-09-21 10:46:42 INFO NettyClientWorkerThread_1 - NETTY CLIENT PIPELINE: CONNECT  UNKNOWN => 127.0.0.1:9876
+2025-09-21 10:46:42 INFO main - RemotingServer started, listening 0.0.0.0:10909
+2025-09-21 10:46:42 INFO NettyEventExecutor - NettyEventExecutor service started
+2025-09-21 10:46:42 INFO NettyClientScan_thread_1 - createChannel: connect remote host[localhost:9876] success, AbstractBootstrap$PendingRegistrationPromise@51b34bd2(success)
+2025-09-21 10:46:42 INFO NettyServerCodecThread_2 - NETTY SERVER PIPELINE: channelRegistered 127.0.0.1:43868
+2025-09-21 10:46:42 INFO NettyServerCodecThread_2 - NETTY SERVER PIPELINE: channelActive, the channel[127.0.0.1:43868]
+2025-09-21 10:46:52 INFO BrokerControllerScheduledThread1 - new name server is chosen. OLD: null , NEW: localhost:9876. namesrvIndex = 854
+2025-09-21 10:47:01 INFO NettyServerCodecThread_3 - NETTY SERVER PIPELINE: channelRegistered 172.19.0.3:53066
+2025-09-21 10:47:01 INFO NettyServerCodecThread_3 - NETTY SERVER PIPELINE: channelActive, the channel[172.19.0.3:53066]
+2025-09-21 10:47:01 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelRegistered 127.0.0.1:35746
+2025-09-21 10:47:01 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelActive, the channel[127.0.0.1:35746]
+2025-09-21 10:47:02 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelRegistered 127.0.0.1:47696
+2025-09-21 10:47:02 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelActive, the channel[127.0.0.1:47696]
+2025-09-21 10:48:00 INFO main - Server is running in TLS permissive mode
+2025-09-21 10:48:00 INFO main - Tls config file doesn't exist, skip it
+2025-09-21 10:48:00 INFO main - Log the final used tls related configuration
+2025-09-21 10:48:00 INFO main - tls.test.mode.enable = true
+2025-09-21 10:48:00 INFO main - tls.server.need.client.auth = none
+2025-09-21 10:48:00 INFO main - tls.server.keyPath = null
+2025-09-21 10:48:00 INFO main - tls.server.keyPassword = null
+2025-09-21 10:48:00 INFO main - tls.server.certPath = null
+2025-09-21 10:48:00 INFO main - tls.server.authClient = false
+2025-09-21 10:48:00 INFO main - tls.server.trustCertPath = null
+2025-09-21 10:48:00 INFO main - tls.client.keyPath = null
+2025-09-21 10:48:00 INFO main - tls.client.keyPassword = null
+2025-09-21 10:48:00 INFO main - tls.client.certPath = null
+2025-09-21 10:48:00 INFO main - tls.client.authServer = false
+2025-09-21 10:48:00 INFO main - tls.client.trustCertPath = null
+2025-09-21 10:48:01 INFO main - Using OpenSSL provider
+2025-09-21 10:48:01 INFO main - SSLContext created for server
+2025-09-21 10:48:01 INFO main - RemotingServer started, listening 0.0.0.0:9876
+2025-09-21 10:48:01 INFO NettyEventExecutor - NettyEventExecutor service started
+2025-09-21 10:48:01 INFO main - name server address updated. NEW : [172.19.0.2:9876] , OLD: null
+2025-09-21 10:48:01 INFO NettyClientScan_thread_1 - createChannel: begin to connect remote host[172.19.0.2:9876] asynchronously
+2025-09-21 10:48:01 INFO NettyClientWorkerThread_1 - NETTY CLIENT PIPELINE: CONNECT  UNKNOWN => 172.19.0.2:9876
+2025-09-21 10:48:01 INFO NettyClientScan_thread_1 - createChannel: connect remote host[172.19.0.2:9876] success, AbstractBootstrap$PendingRegistrationPromise@67da73d4(success)
+2025-09-21 10:48:01 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelRegistered 172.19.0.2:55646
+2025-09-21 10:48:01 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelActive, the channel[172.19.0.2:55646]
+2025-09-21 10:48:05 INFO main - Server is running in TLS permissive mode
+2025-09-21 10:48:05 INFO main - Tls config file doesn't exist, skip it
+2025-09-21 10:48:05 INFO main - Log the final used tls related configuration
+2025-09-21 10:48:05 INFO main - tls.test.mode.enable = true
+2025-09-21 10:48:05 INFO main - tls.server.need.client.auth = none
+2025-09-21 10:48:05 INFO main - tls.server.keyPath = null
+2025-09-21 10:48:05 INFO main - tls.server.keyPassword = null
+2025-09-21 10:48:05 INFO main - tls.server.certPath = null
+2025-09-21 10:48:05 INFO main - tls.server.authClient = false
+2025-09-21 10:48:05 INFO main - tls.server.trustCertPath = null
+2025-09-21 10:48:05 INFO main - tls.client.keyPath = null
+2025-09-21 10:48:05 INFO main - tls.client.keyPassword = null
+2025-09-21 10:48:05 INFO main - tls.client.certPath = null
+2025-09-21 10:48:05 INFO main - tls.client.authServer = false
+2025-09-21 10:48:05 INFO main - tls.client.trustCertPath = null
+2025-09-21 10:48:05 INFO main - Using OpenSSL provider
+2025-09-21 10:48:06 INFO main - SSLContext created for server
+2025-09-21 10:48:06 INFO main - Server is running in TLS permissive mode
+2025-09-21 10:48:06 INFO main - Tls config file doesn't exist, skip it
+2025-09-21 10:48:06 INFO main - Log the final used tls related configuration
+2025-09-21 10:48:06 INFO main - tls.test.mode.enable = true
+2025-09-21 10:48:06 INFO main - tls.server.need.client.auth = none
+2025-09-21 10:48:06 INFO main - tls.server.keyPath = null
+2025-09-21 10:48:06 INFO main - tls.server.keyPassword = null
+2025-09-21 10:48:06 INFO main - tls.server.certPath = null
+2025-09-21 10:48:06 INFO main - tls.server.authClient = false
+2025-09-21 10:48:06 INFO main - tls.server.trustCertPath = null
+2025-09-21 10:48:06 INFO main - tls.client.keyPath = null
+2025-09-21 10:48:06 INFO main - tls.client.keyPassword = null
+2025-09-21 10:48:06 INFO main - tls.client.certPath = null
+2025-09-21 10:48:06 INFO main - tls.client.authServer = false
+2025-09-21 10:48:06 INFO main - tls.client.trustCertPath = null
+2025-09-21 10:48:06 INFO main - Using OpenSSL provider
+2025-09-21 10:48:06 INFO main - SSLContext created for server
+2025-09-21 10:48:06 INFO main - name server address updated. NEW : [localhost:9876] , OLD: null
+2025-09-21 10:48:06 INFO NettyClientScan_thread_1 - createChannel: begin to connect remote host[localhost:9876] asynchronously
+2025-09-21 10:48:06 INFO main - RemotingServer started, listening 0.0.0.0:10911
+2025-09-21 10:48:06 INFO NettyEventExecutor - NettyEventExecutor service started
+2025-09-21 10:48:06 INFO main - RemotingServer started, listening 0.0.0.0:10909
+2025-09-21 10:48:06 INFO NettyEventExecutor - NettyEventExecutor service started
+2025-09-21 10:48:06 INFO NettyClientWorkerThread_1 - NETTY CLIENT PIPELINE: CONNECT  UNKNOWN => 127.0.0.1:9876
+2025-09-21 10:48:06 INFO NettyClientScan_thread_1 - createChannel: connect remote host[localhost:9876] success, AbstractBootstrap$PendingRegistrationPromise@3b851263(success)
+2025-09-21 10:48:06 INFO NettyServerCodecThread_2 - NETTY SERVER PIPELINE: channelRegistered 127.0.0.1:50574
+2025-09-21 10:48:06 INFO NettyServerCodecThread_2 - NETTY SERVER PIPELINE: channelActive, the channel[127.0.0.1:50574]
+2025-09-21 10:48:16 INFO BrokerControllerScheduledThread1 - new name server is chosen. OLD: null , NEW: localhost:9876. namesrvIndex = 375
+2025-09-21 10:48:30 INFO NettyServerCodecThread_3 - NETTY SERVER PIPELINE: channelRegistered 172.19.0.2:45936
+2025-09-21 10:48:30 INFO NettyServerCodecThread_3 - NETTY SERVER PIPELINE: channelActive, the channel[172.19.0.2:45936]
+2025-09-21 10:48:30 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelRegistered 127.0.0.1:58554
+2025-09-21 10:48:30 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelActive, the channel[127.0.0.1:58554]
+2025-09-21 10:48:31 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelRegistered 127.0.0.1:32828
+2025-09-21 10:48:31 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelActive, the channel[127.0.0.1:32828]
+2025-09-21 10:50:01 WARN NettyClientWorkerThread_1 - NETTY CLIENT PIPELINE: IDLE exception [172.19.0.2:9876]
+2025-09-21 10:50:01 INFO NettyClientWorkerThread_1 - closeChannel: the channel[172.19.0.2:9876] was removed from channel table
+2025-09-21 10:50:01 INFO NettyClientWorkerThread_1 - NETTY CLIENT PIPELINE: CLOSE 172.19.0.2:9876
+2025-09-21 10:50:01 INFO NettyClientWorkerThread_1 - eventCloseChannel: the channel[null] has been removed from the channel table before
+2025-09-21 10:50:01 WARN NettyServerCodecThread_1 - NETTY SERVER PIPELINE: IDLE exception [172.19.0.2:55646]
+2025-09-21 10:50:01 INFO NettyServerNIOSelector_3_1 - closeChannel: close the connection to remote address[172.19.0.2:55646] result: true
+2025-09-21 10:50:01 INFO NettyClientSelector_1 - closeChannel: close the connection to remote address[172.19.0.2:9876] result: true
+2025-09-21 10:50:01 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelInactive, the channel[172.19.0.2:55646]
+2025-09-21 10:50:01 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelUnregistered, the channel[172.19.0.2:55646]
+2025-09-21 10:50:04 INFO NettyClientScan_thread_2 - createChannel: begin to connect remote host[172.19.0.2:9876] asynchronously
+2025-09-21 10:50:04 INFO NettyClientWorkerThread_2 - NETTY CLIENT PIPELINE: CONNECT  UNKNOWN => 172.19.0.2:9876
+2025-09-21 10:50:04 INFO NettyClientScan_thread_2 - createChannel: connect remote host[172.19.0.2:9876] success, AbstractBootstrap$PendingRegistrationPromise@132b0eed(success)
+2025-09-21 10:50:04 INFO NettyServerCodecThread_4 - NETTY SERVER PIPELINE: channelRegistered 172.19.0.2:45370
+2025-09-21 10:50:04 INFO NettyServerCodecThread_4 - NETTY SERVER PIPELINE: channelActive, the channel[172.19.0.2:45370]
+2025-09-21 10:52:04 WARN NettyClientWorkerThread_2 - NETTY CLIENT PIPELINE: IDLE exception [172.19.0.2:9876]
+2025-09-21 10:52:04 INFO NettyClientWorkerThread_2 - closeChannel: the channel[172.19.0.2:9876] was removed from channel table
+2025-09-21 10:52:04 INFO NettyClientWorkerThread_2 - NETTY CLIENT PIPELINE: CLOSE 172.19.0.2:9876
+2025-09-21 10:52:04 INFO NettyClientWorkerThread_2 - eventCloseChannel: the channel[null] has been removed from the channel table before
+2025-09-21 10:52:04 INFO NettyClientSelector_1 - closeChannel: close the connection to remote address[172.19.0.2:9876] result: true
+2025-09-21 10:52:04 INFO NettyServerCodecThread_4 - NETTY SERVER PIPELINE: channelInactive, the channel[172.19.0.2:45370]
+2025-09-21 10:52:04 INFO NettyServerCodecThread_4 - NETTY SERVER PIPELINE: channelUnregistered, the channel[172.19.0.2:45370]
+2025-09-21 10:52:04 INFO NettyClientScan_thread_2 - createChannel: begin to connect remote host[172.19.0.2:9876] asynchronously
+2025-09-21 10:52:04 INFO NettyClientWorkerThread_3 - NETTY CLIENT PIPELINE: CONNECT  UNKNOWN => 172.19.0.2:9876
+2025-09-21 10:52:04 INFO NettyClientScan_thread_2 - createChannel: connect remote host[172.19.0.2:9876] success, AbstractBootstrap$PendingRegistrationPromise@1dece2f8(success)
+2025-09-21 10:52:04 INFO NettyServerCodecThread_5 - NETTY SERVER PIPELINE: channelRegistered 172.19.0.2:56140
+2025-09-21 10:52:04 INFO NettyServerCodecThread_5 - NETTY SERVER PIPELINE: channelActive, the channel[172.19.0.2:56140]
+2025-09-21 10:54:04 WARN NettyClientWorkerThread_3 - NETTY CLIENT PIPELINE: IDLE exception [172.19.0.2:9876]
+2025-09-21 10:54:04 INFO NettyClientWorkerThread_3 - closeChannel: the channel[172.19.0.2:9876] was removed from channel table
+2025-09-21 10:54:04 INFO NettyClientWorkerThread_3 - NETTY CLIENT PIPELINE: CLOSE 172.19.0.2:9876
+2025-09-21 10:54:04 INFO NettyClientWorkerThread_3 - eventCloseChannel: the channel[null] has been removed from the channel table before
+2025-09-21 10:54:04 WARN NettyServerCodecThread_5 - NETTY SERVER PIPELINE: IDLE exception [172.19.0.2:56140]
+2025-09-21 10:54:04 INFO NettyClientSelector_1 - closeChannel: close the connection to remote address[172.19.0.2:9876] result: true
+2025-09-21 10:54:04 INFO NettyServerNIOSelector_3_2 - closeChannel: close the connection to remote address[172.19.0.2:56140] result: true
+2025-09-21 10:54:04 INFO NettyServerCodecThread_5 - NETTY SERVER PIPELINE: channelInactive, the channel[172.19.0.2:56140]
+2025-09-21 10:54:04 INFO NettyServerCodecThread_5 - NETTY SERVER PIPELINE: channelUnregistered, the channel[172.19.0.2:56140]
+2025-09-21 10:54:04 INFO NettyClientScan_thread_2 - createChannel: begin to connect remote host[172.19.0.2:9876] asynchronously
+2025-09-21 10:54:04 INFO NettyClientWorkerThread_4 - NETTY CLIENT PIPELINE: CONNECT  UNKNOWN => 172.19.0.2:9876
+2025-09-21 10:54:04 INFO NettyClientScan_thread_2 - createChannel: connect remote host[172.19.0.2:9876] success, AbstractBootstrap$PendingRegistrationPromise@19d3659d(success)
+2025-09-21 10:54:04 INFO NettyServerCodecThread_6 - NETTY SERVER PIPELINE: channelRegistered 172.19.0.2:48758
+2025-09-21 10:54:04 INFO NettyServerCodecThread_6 - NETTY SERVER PIPELINE: channelActive, the channel[172.19.0.2:48758]
+2025-09-21 10:56:04 WARN NettyClientWorkerThread_4 - NETTY CLIENT PIPELINE: IDLE exception [172.19.0.2:9876]
+2025-09-21 10:56:04 INFO NettyClientWorkerThread_4 - closeChannel: the channel[172.19.0.2:9876] was removed from channel table
+2025-09-21 10:56:04 INFO NettyClientWorkerThread_4 - NETTY CLIENT PIPELINE: CLOSE 172.19.0.2:9876
+2025-09-21 10:56:04 INFO NettyClientWorkerThread_4 - eventCloseChannel: the channel[null] has been removed from the channel table before
+2025-09-21 10:56:04 INFO NettyClientSelector_1 - closeChannel: close the connection to remote address[172.19.0.2:9876] result: true
+2025-09-21 10:56:04 INFO NettyServerCodecThread_6 - NETTY SERVER PIPELINE: channelInactive, the channel[172.19.0.2:48758]
+2025-09-21 10:56:04 INFO NettyServerCodecThread_6 - NETTY SERVER PIPELINE: channelUnregistered, the channel[172.19.0.2:48758]
+2025-09-21 10:56:04 INFO NettyClientScan_thread_2 - createChannel: begin to connect remote host[172.19.0.2:9876] asynchronously
+2025-09-21 10:56:04 INFO NettyClientWorkerThread_1 - NETTY CLIENT PIPELINE: CONNECT  UNKNOWN => 172.19.0.2:9876
+2025-09-21 10:56:04 INFO NettyClientScan_thread_2 - createChannel: connect remote host[172.19.0.2:9876] success, AbstractBootstrap$PendingRegistrationPromise@5cd1e8c3(success)
+2025-09-21 10:56:04 INFO NettyServerCodecThread_7 - NETTY SERVER PIPELINE: channelRegistered 172.19.0.2:45046
+2025-09-21 10:56:04 INFO NettyServerCodecThread_7 - NETTY SERVER PIPELINE: channelActive, the channel[172.19.0.2:45046]
+2025-09-21 10:58:04 WARN NettyClientWorkerThread_1 - NETTY CLIENT PIPELINE: IDLE exception [172.19.0.2:9876]
+2025-09-21 10:58:04 INFO NettyClientWorkerThread_1 - closeChannel: the channel[172.19.0.2:9876] was removed from channel table
+2025-09-21 10:58:04 INFO NettyClientWorkerThread_1 - NETTY CLIENT PIPELINE: CLOSE 172.19.0.2:9876
+2025-09-21 10:58:04 INFO NettyClientWorkerThread_1 - eventCloseChannel: the channel[null] has been removed from the channel table before
+2025-09-21 10:58:04 INFO NettyClientSelector_1 - closeChannel: close the connection to remote address[172.19.0.2:9876] result: true
+2025-09-21 10:58:04 INFO NettyServerCodecThread_7 - NETTY SERVER PIPELINE: channelInactive, the channel[172.19.0.2:45046]
+2025-09-21 10:58:04 INFO NettyServerCodecThread_7 - NETTY SERVER PIPELINE: channelUnregistered, the channel[172.19.0.2:45046]
+2025-09-21 10:58:04 INFO NettyClientScan_thread_2 - createChannel: begin to connect remote host[172.19.0.2:9876] asynchronously
+2025-09-21 10:58:04 INFO NettyClientWorkerThread_2 - NETTY CLIENT PIPELINE: CONNECT  UNKNOWN => 172.19.0.2:9876
+2025-09-21 10:58:04 INFO NettyClientScan_thread_2 - createChannel: connect remote host[172.19.0.2:9876] success, AbstractBootstrap$PendingRegistrationPromise@1746d9d2(success)
+2025-09-21 10:58:04 INFO NettyServerCodecThread_8 - NETTY SERVER PIPELINE: channelRegistered 172.19.0.2:40978
+2025-09-21 10:58:04 INFO NettyServerCodecThread_8 - NETTY SERVER PIPELINE: channelActive, the channel[172.19.0.2:40978]
+2025-09-21 11:00:04 WARN NettyClientWorkerThread_2 - NETTY CLIENT PIPELINE: IDLE exception [172.19.0.2:9876]
+2025-09-21 11:00:04 INFO NettyClientWorkerThread_2 - closeChannel: the channel[172.19.0.2:9876] was removed from channel table
+2025-09-21 11:00:04 INFO NettyClientWorkerThread_2 - NETTY CLIENT PIPELINE: CLOSE 172.19.0.2:9876
+2025-09-21 11:00:04 INFO NettyClientWorkerThread_2 - eventCloseChannel: the channel[null] has been removed from the channel table before
+2025-09-21 11:00:04 INFO NettyClientSelector_1 - closeChannel: close the connection to remote address[172.19.0.2:9876] result: true
+2025-09-21 11:00:04 WARN NettyServerCodecThread_8 - NETTY SERVER PIPELINE: IDLE exception [172.19.0.2:40978]
+2025-09-21 11:00:04 INFO NettyServerNIOSelector_3_2 - closeChannel: close the connection to remote address[172.19.0.2:40978] result: true
+2025-09-21 11:00:04 INFO NettyServerCodecThread_8 - NETTY SERVER PIPELINE: channelInactive, the channel[172.19.0.2:40978]
+2025-09-21 11:00:04 INFO NettyServerCodecThread_8 - NETTY SERVER PIPELINE: channelUnregistered, the channel[172.19.0.2:40978]
+2025-09-21 11:00:04 INFO NettyClientScan_thread_2 - createChannel: begin to connect remote host[172.19.0.2:9876] asynchronously
+2025-09-21 11:00:04 INFO NettyClientWorkerThread_3 - NETTY CLIENT PIPELINE: CONNECT  UNKNOWN => 172.19.0.2:9876
+2025-09-21 11:00:04 INFO NettyClientScan_thread_2 - createChannel: connect remote host[172.19.0.2:9876] success, AbstractBootstrap$PendingRegistrationPromise@6dc712e0(success)
+2025-09-21 11:00:04 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelRegistered 172.19.0.2:47176
+2025-09-21 11:00:04 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelActive, the channel[172.19.0.2:47176]
+2025-09-21 11:02:04 WARN NettyClientWorkerThread_3 - NETTY CLIENT PIPELINE: IDLE exception [172.19.0.2:9876]
+2025-09-21 11:02:04 INFO NettyClientWorkerThread_3 - closeChannel: the channel[172.19.0.2:9876] was removed from channel table
+2025-09-21 11:02:04 INFO NettyClientWorkerThread_3 - NETTY CLIENT PIPELINE: CLOSE 172.19.0.2:9876
+2025-09-21 11:02:04 INFO NettyClientWorkerThread_3 - eventCloseChannel: the channel[null] has been removed from the channel table before
+2025-09-21 11:02:04 INFO NettyClientSelector_1 - closeChannel: close the connection to remote address[172.19.0.2:9876] result: true
+2025-09-21 11:02:04 WARN NettyServerCodecThread_1 - NETTY SERVER PIPELINE: IDLE exception [172.19.0.2:47176]
+2025-09-21 11:02:04 INFO NettyServerNIOSelector_3_3 - closeChannel: close the connection to remote address[172.19.0.2:47176] result: true
+2025-09-21 11:02:04 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelInactive, the channel[172.19.0.2:47176]
+2025-09-21 11:02:04 INFO NettyServerCodecThread_1 - NETTY SERVER PIPELINE: channelUnregistered, the channel[172.19.0.2:47176]
+2025-09-21 11:02:04 INFO NettyClientScan_thread_2 - createChannel: begin to connect remote host[172.19.0.2:9876] asynchronously
+2025-09-21 11:02:04 INFO NettyClientWorkerThread_4 - NETTY CLIENT PIPELINE: CONNECT  UNKNOWN => 172.19.0.2:9876
+2025-09-21 11:02:04 INFO NettyClientScan_thread_2 - createChannel: connect remote host[172.19.0.2:9876] success, AbstractBootstrap$PendingRegistrationPromise@6fba7d48(success)
+2025-09-21 11:02:04 INFO NettyServerCodecThread_2 - NETTY SERVER PIPELINE: channelRegistered 172.19.0.2:50900
+2025-09-21 11:02:04 INFO NettyServerCodecThread_2 - NETTY SERVER PIPELINE: channelActive, the channel[172.19.0.2:50900]
+2025-09-21 11:04:04 WARN NettyClientWorkerThread_4 - NETTY CLIENT PIPELINE: IDLE exception [172.19.0.2:9876]
+2025-09-21 11:04:04 INFO NettyClientWorkerThread_4 - closeChannel: the channel[172.19.0.2:9876] was removed from channel table
+2025-09-21 11:04:04 INFO NettyClientWorkerThread_4 - NETTY CLIENT PIPELINE: CLOSE 172.19.0.2:9876
+2025-09-21 11:04:04 INFO NettyClientWorkerThread_4 - eventCloseChannel: the channel[null] has been removed from the channel table before
+2025-09-21 11:04:04 INFO NettyClientSelector_1 - closeChannel: close the connection to remote address[172.19.0.2:9876] result: true
+2025-09-21 11:04:04 INFO NettyServerCodecThread_2 - NETTY SERVER PIPELINE: channelInactive, the channel[172.19.0.2:50900]
+2025-09-21 11:04:04 INFO NettyServerCodecThread_2 - NETTY SERVER PIPELINE: channelUnregistered, the channel[172.19.0.2:50900]
+2025-09-21 11:04:04 INFO NettyClientScan_thread_2 - createChannel: begin to connect remote host[172.19.0.2:9876] asynchronously
+2025-09-21 11:04:04 INFO NettyClientWorkerThread_1 - NETTY CLIENT PIPELINE: CONNECT  UNKNOWN => 172.19.0.2:9876
+2025-09-21 11:04:04 INFO NettyClientScan_thread_2 - createChannel: connect remote host[172.19.0.2:9876] success, AbstractBootstrap$PendingRegistrationPromise@3cfe178c(success)
+2025-09-21 11:04:04 INFO NettyServerCodecThread_3 - NETTY SERVER PIPELINE: channelRegistered 172.19.0.2:35746
+2025-09-21 11:04:04 INFO NettyServerCodecThread_3 - NETTY SERVER PIPELINE: channelActive, the channel[172.19.0.2:35746]
+2025-09-21 11:06:04 WARN NettyClientWorkerThread_1 - NETTY CLIENT PIPELINE: IDLE exception [172.19.0.2:9876]
+2025-09-21 11:06:04 INFO NettyClientWorkerThread_1 - closeChannel: the channel[172.19.0.2:9876] was removed from channel table
+2025-09-21 11:06:04 INFO NettyClientWorkerThread_1 - NETTY CLIENT PIPELINE: CLOSE 172.19.0.2:9876
+2025-09-21 11:06:04 INFO NettyClientWorkerThread_1 - eventCloseChannel: the channel[null] has been removed from the channel table before
+2025-09-21 11:06:04 INFO NettyClientSelector_1 - closeChannel: close the connection to remote address[172.19.0.2:9876] result: true
+2025-09-21 11:06:04 INFO NettyServerCodecThread_3 - NETTY SERVER PIPELINE: channelInactive, the channel[172.19.0.2:35746]
+2025-09-21 11:06:04 INFO NettyServerCodecThread_3 - NETTY SERVER PIPELINE: channelUnregistered, the channel[172.19.0.2:35746]
+2025-09-21 11:06:04 INFO NettyClientScan_thread_2 - createChannel: begin to connect remote host[172.19.0.2:9876] asynchronously
+2025-09-21 11:06:04 INFO NettyClientWorkerThread_2 - NETTY CLIENT PIPELINE: CONNECT  UNKNOWN => 172.19.0.2:9876
+2025-09-21 11:06:04 INFO NettyClientScan_thread_2 - createChannel: connect remote host[172.19.0.2:9876] success, AbstractBootstrap$PendingRegistrationPromise@1dd7c188(success)
+2025-09-21 11:06:04 INFO NettyServerCodecThread_4 - NETTY SERVER PIPELINE: channelRegistered 172.19.0.2:55766
+2025-09-21 11:06:04 INFO NettyServerCodecThread_4 - NETTY SERVER PIPELINE: channelActive, the channel[172.19.0.2:55766]
